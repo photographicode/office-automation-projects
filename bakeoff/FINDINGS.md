@@ -1,5 +1,7 @@
 # What the model contest found
 
+![Bar chart of five language models by the share of statements read with every field right: 98%, 80%, 69%, 40% and 0%.](figure.webp)
+
 Updated 20 Dec 2026, about 12:30. Every lane has finished except Nemotron 3 Ultra, which never ran. The machine-made table is in [RESULTS.md](RESULTS.md). Every document's result, including which fields were wrong, is in `results/`.
 
 ## The test

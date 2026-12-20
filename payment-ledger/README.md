@@ -1,5 +1,7 @@
 # Payment ledger
 
+![Terminal output of the payment ledger demo: 145 statements posted, a trial balance where debits and credits both total $140,299.80, and 55 mistaken approvals refused.](figure.webp)
+
 A practice project, not client work. All data is made up (the same 200 statements as the checker app).
 This is the step after the [payment-posting checker](../checker-app). The checker decides which statements are safe to trust. This project takes the ones that were approved and posts them as double-entry bookkeeping in a Postgres-style database, in a way that is safe to run twice and cannot quietly go out of balance.
 

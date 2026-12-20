@@ -1,5 +1,7 @@
 # Silence cutter
 
+![Timeline of a 12 second clip with three talking stretches and four cut silences, then the 5.9 second result, with the tool's output: verified ok.](figure.webp)
+
 A practice project, not client work. There is no AI in it: it is plain code and ffmpeg.
 
 Taking the pauses out of a recording is a few lines of ffmpeg. Knowing that the result is right is harder, and it is the part that matters, because a cut in the wrong place or sound that drifts away from the picture is easy to miss by eye. This tool cuts the silences out of a talking video, then measures the new file and fails loudly if something is off.

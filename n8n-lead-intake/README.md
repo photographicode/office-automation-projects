@@ -1,5 +1,7 @@
 # Lead intake in n8n
 
+![Diagram of the nine node n8n workflow: webhook, validate, branch, local model and answer check with a draft reply, plus a reply 400 branch, a reply 200 step and a separate daily report lane.](figure.webp)
+
 A practice project, not client work. Every lead in it is made up.
 
 A small business gets enquiries from a web form. Someone has to read each one, decide if it deserves a call, and write back. This workflow does the sorting and the first draft, and leaves the sending to a person.

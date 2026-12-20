@@ -1,5 +1,7 @@
 # Caption quality checker
 
+![Terminal output of the caption checker listing eleven of 22 findings in a 120 caption file, such as too short, too fast and line too long.](figure.webp)
+
 A practice project, not client work. There is no AI in the checker itself: it is plain code.
 
 Subtitles can be accurate and still unusable: lines too long for the screen, text that flashes by too fast to read, captions that overlap, or an audio track that is too quiet or too loud. This tool checks those things in an `.srt` file, and optionally checks the loudness of the video that goes with it. It is the layout half of caption quality. The accuracy half (did it hear the right words) is in [`../subtitle-wer`](../subtitle-wer).

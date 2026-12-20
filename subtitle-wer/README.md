@@ -1,5 +1,7 @@
 # Subtitle accuracy check (word error rate)
 
+![A word error rate of 2.6% over 684 words, with bars for two synthetic voices at two speeds, and a spoken and a heard sentence with the differing words marked.](figure.webp)
+
 A practice project. It answers one question with a number: how many words does a speech-to-text tool get wrong?
 
 ## How it works

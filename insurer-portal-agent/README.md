@@ -1,5 +1,7 @@
 # Browser agent for a fictional insurer portal
 
+![Two screens of a fictional insurer portal side by side, normal layout and changed layout. The agent read 40 of 40 members on the normal layout and handed 10 of 10 to a person on the changed layout, with no wrong values.](figure.webp)
+
 A practice project, not client work. The portal is a fake I wrote, the members are made up, and the login (`office` / `demo-password`) works only on that fake.
 
 Front-desk staff spend a lot of time logging in to insurer sites to check what a patient's plan covers. This project is a small version of that job: a program opens a browser, signs in, looks up each member, reads the benefits, and writes them down. What matters is how it behaves when the site misbehaves.
