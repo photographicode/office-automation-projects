@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-962569 | Patient: Avery Patel | Provider: Maple Street Dental (fictional) | Service date 2026-11-06
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D2392 on tooth #24. Dentist charged $309.37; plan allows $264.80; adjustment $44.57; we paid $211.84; you owe $52.96. 
+Line 2: procedure D2392 on tooth #24. Dentist charged $309.37; plan allows $264.80; adjustment $44.57; we paid $211.84; you owe $52.96. 
+TOTAL PAID $423.68 | TOTAL PATIENT $105.92 | TOTAL ADJUSTMENT $89.14
+Payment (EFT) received: $211.84

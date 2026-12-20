@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-454397 | Patient: Jamie Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-03-22
+Coverage: preventive 100% / basic 70% / major 60%
+D0274  $76.38  ALLOWED $67.08  ADJ $9.30  PD $17.08  PT $50.00    T0
+D2392  $276.96  ALLOWED $190.87  ADJ $86.09  PD $133.60  PT $57.27    T2
+TOTAL PAID $150.68 | TOTAL PATIENT $107.27 | TOTAL ADJUSTMENT $95.39
+Payment (EFT) received: $150.68

@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-656582 | Patient: Taylor Lindqvist | Provider: Maple Street Dental (fictional) | Service date 2026-04-27
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2392 | 21 | $313.20 | $237.41 | $75.79 | $149.92 | $87.49 | 
+D2392 | 23 | $313.46 | $192.77 | $120.69 | $154.21 | $38.56 | 
+D1110 | - | $134.89 | $105.97 | $28.92 | $0.00 | $105.97 | CARC 119 annual maximum reached
+D2392 | 21 | $313.20 | $237.41 | $75.79 | $149.92 | $87.49 | 
+TOTAL PAID $454.05 | TOTAL PATIENT $319.51 | TOTAL ADJUSTMENT $301.19
+Payment (EFT) received: $304.13

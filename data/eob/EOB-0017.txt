@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-759209 | Patient: Riley Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-05-20
+Coverage: preventive 100% / basic 70% / major 60%
+D0120  $58.04  ALLOWED $38.69  ADJ $19.35  PD $0.00  PT $38.69    T0
+D0274  $70.16  ALLOWED $45.65  ADJ $24.51  PD $34.34  PT $11.31    T0
+TOTAL PAID $34.34 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $43.86
+Payment (EFT) received: $34.34

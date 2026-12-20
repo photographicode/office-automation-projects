@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-410106 | Patient: Quinn Lindqvist | Provider: Maple Street Dental (fictional) | Service date 2026-02-15
+Coverage: preventive 100% / basic 70% / major 60%
+D6240  $1,255.32  ALLOWED $815.15  ADJ $440.17  PD $459.09  PT $356.06    T25
+D6240  $1,255.32  ALLOWED $815.15  ADJ $440.17  PD $459.09  PT $356.06    T25
+TOTAL PAID $918.18 | TOTAL PATIENT $712.12 | TOTAL ADJUSTMENT $880.34
+Payment (EFT) received: $459.09

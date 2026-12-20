@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-586237 | Patient: Riley Silva | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-05
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0120. Dentist charged $53.47; plan allows $42.97; adjustment $10.50; we paid $42.97; you owe $0.00. 
+Line 2: procedure D0120. Dentist charged $52.35; plan allows $43.58; adjustment $8.77; we paid $43.58; you owe $0.00. 
+TOTAL PAID $86.55 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $19.27
+Payment (EFT) received: $86.55

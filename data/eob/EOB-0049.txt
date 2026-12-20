@@ -1,0 +1,9 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-256620 | Patient: Drew Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-06-09
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D2391 on tooth #29. Dentist charged $223.74; plan allows $156.81; adjustment $66.93; we paid $74.76; you owe $82.05. 
+Line 2: procedure D1110. Dentist charged $118.24; plan allows $95.56; adjustment $22.68; we paid $0.00; you owe $95.56. CARC N130 not a covered service
+Line 3: procedure D1206. Dentist charged $40.48; plan allows $35.23; adjustment $5.25; we paid $35.23; you owe $0.00. 
+Line 4: procedure D6240 on tooth #15. Dentist charged $1,242.05; plan allows $1,000.16; adjustment $241.89; we paid $600.09; you owe $400.07. 
+TOTAL PAID $710.08 | TOTAL PATIENT $577.68 | TOTAL ADJUSTMENT $336.75
+Payment (EFT) received: $710.08

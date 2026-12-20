@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-965881 | Patient: Jordan Lindqvist | Provider: Lakeside Smiles (fictional) | Service date 2026-07-27
+Coverage: preventive 100% / basic 80% / major 50%
+D1206  $43.98  ALLOWED $33.69  ADJ $10.29  PD $0.00  PT $33.69    T0
+D6240  $1,070.48  ALLOWED $932.56  ADJ $137.92  PD $458.12  PT $474.44    T17
+D1110  $119.76  ALLOWED $91.56  ADJ $28.20  PD $91.56  PT $0.00    T0
+D7140  $244.95  ALLOWED $210.97  ADJ $33.98  PD $168.77  PT $42.20    T4
+D2392  $303.16  ALLOWED $215.40  ADJ $87.76  PD $172.32  PT $43.08    T22
+TOTAL PAID $890.77 | TOTAL PATIENT $593.41 | TOTAL ADJUSTMENT $298.15
+Payment (EFT) received: $890.77

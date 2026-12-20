@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-957046 | Patient: Taylor Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-10-08
+Coverage: preventive 100% / basic 80% / major 50%
+D0274  $79.41  ALLOWED $55.78  ADJ $23.63  PD $5.78  PT $50.00    T0
+D0274  $76.71  ALLOWED $47.83  ADJ $28.88  PD $47.83  PT $0.00    T0
+D7140  $239.68  ALLOWED $206.37  ADJ $33.31  PD $165.09  PT $41.28    T4
+D0120  $52.37  ALLOWED $31.63  ADJ $20.74  PD $31.63  PT $0.00    T0
+TOTAL PAID $250.33 | TOTAL PATIENT $91.28 | TOTAL ADJUSTMENT $106.56
+Payment (EFT) received: $250.33

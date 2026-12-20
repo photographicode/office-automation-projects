@@ -1,0 +1,7 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-602107 | Patient: Jordan Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-01-13
+Coverage: preventive 100% / basic 70% / major 50%
+D1110  $132.60  ALLOWED $81.20  ADJ $51.40  PD $31.20  PT $50.00    T0
+D2740  $1,360.62  ALLOWED $916.55  ADJ $444.07  PD $458.27  PT $458.28    T2
+TOTAL PAID $489.47 | TOTAL PATIENT $508.28 | TOTAL ADJUSTMENT $495.47
+Payment (EFT) received: $489.47

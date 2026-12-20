@@ -1,0 +1,9 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-352457 | Patient: Drew Nguyen | Provider: Lakeside Smiles (fictional) | Service date 2026-07-14
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D4341 | 25 | $268.79 | $234.49 | $34.30 | $147.59 | $86.90 | 
+D2392 | 16 | $311.01 | $264.81 | $46.20 | $211.84 | $52.97 | 
+D2740 | 25 | $1,260.25 | $1,105.01 | $155.24 | $663.00 | $442.01 | 
+TOTAL PAID $1,022.43 | TOTAL PATIENT $581.88 | TOTAL ADJUSTMENT $235.74
+Payment (EFT) received: $1,022.43

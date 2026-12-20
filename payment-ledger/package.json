@@ -1,0 +1,19 @@
+{
+  "name": "payment-ledger",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Practice project: posts approved dental payment statements into a double-entry ledger in Postgres SQL (PGlite). Made-up data only.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/",
+    "test:fast": "node --test test/ledger.test.ts",
+    "demo": "node src/demo.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3"
+  },
+  "devDependencies": {
+    "embedded-postgres": "18.7.0-beta.19",
+    "pg": "^8.23.1"
+  }
+}

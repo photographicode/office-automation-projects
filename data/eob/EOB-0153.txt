@@ -1,0 +1,6 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-711086 | Patient: Sam Patel | Provider: Maple Street Dental (fictional) | Service date 2026-04-28
+Coverage: preventive 100% / basic 80% / major 50%
+D2391  $232.53  ALLOWED $145.53  ADJ $87.00  PD $116.42  PT $29.11    T23
+TOTAL PAID $116.42 | TOTAL PATIENT $29.11 | TOTAL ADJUSTMENT $87.00
+Payment (EFT) received: $86.42

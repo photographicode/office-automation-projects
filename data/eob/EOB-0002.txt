@@ -1,0 +1,9 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-620528 | Patient: Taylor Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-10-19
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D0120. Dentist charged $62.98; plan allows $38.60; adjustment $24.38; we paid $38.60; you owe $0.00. 
+Line 2: procedure D1206. Dentist charged $41.35; plan allows $31.07; adjustment $10.28; we paid $31.07; you owe $0.00. 
+Line 3: procedure D4341 on tooth #13. Dentist charged $289.43; plan allows $188.30; adjustment $101.13; we paid $131.81; you owe $56.49. 
+Line 4: procedure D2391 on tooth #14. Dentist charged $203.59; plan allows $162.74; adjustment $40.85; we paid $113.91; you owe $48.83. 
+TOTAL PAID $315.39 | TOTAL PATIENT $105.32 | TOTAL ADJUSTMENT $176.64
+Payment (EFT) received: $315.39

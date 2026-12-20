@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-154206 | Patient: Drew Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-01-28
+Coverage: preventive 100% / basic 80% / major 60%
+D6240  $1,088.38  ALLOWED $874.89  ADJ $213.49  PD $494.93  PT $379.96    T1
+D2392  $316.49  ALLOWED $227.44  ADJ $89.05  PD $181.95  PT $45.49    T26
+D2740  $1,351.88  ALLOWED $985.59  ADJ $366.29  PD $591.35  PT $394.24    T1
+TOTAL PAID $1,268.23 | TOTAL PATIENT $819.69 | TOTAL ADJUSTMENT $668.83
+Payment (EFT) received: $1,268.23

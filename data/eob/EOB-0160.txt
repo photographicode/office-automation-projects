@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-470833 | Patient: Morgan Patel | Provider: Maple Street Dental (fictional) | Service date 2026-09-27
+Coverage: preventive 100% / basic 70% / major 50%
+D6240  $1,080.16  ALLOWED $918.00  ADJ $162.16  PD $0.00  PT $918.00  CARC B5 frequency limit exceeded  T31
+D6240  $1,167.92  ALLOWED $920.05  ADJ $247.87  PD $435.02  PT $485.03    T18
+D2392  $286.31  ALLOWED $245.33  ADJ $40.98  PD $171.73  PT $73.60    T19
+D6240  $1,071.64  ALLOWED $777.90  ADJ $293.74  PD $0.00  PT $777.90  CARC N130 not a covered service  T20
+TOTAL PAID $606.75 | TOTAL PATIENT $2,254.53 | TOTAL ADJUSTMENT $744.75
+Payment (EFT) received: $606.75

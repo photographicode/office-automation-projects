@@ -1,0 +1,7 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-855684 | Patient: Sam Patel | Provider: Maple Street Dental (fictional) | Service date 2026-05-10
+Coverage: preventive 100% / basic 70% / major 60%
+D0150  $101.37  ALLOWED $75.84  ADJ $25.53  PD $75.84  PT $0.00    T0
+D6240  $1,241.41  ALLOWED $1,017.37  ADJ $224.04  PD $610.42  PT $406.95    T21
+TOTAL PAID $686.26 | TOTAL PATIENT $406.95 | TOTAL ADJUSTMENT $249.57
+Payment (EFT) received: $686.26

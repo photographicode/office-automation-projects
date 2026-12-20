@@ -1,0 +1,6 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-402536 | Patient: Quinn Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-05-23
+Coverage: preventive 100% / basic 80% / major 50%
+D2391  $210.54  ALLOWED $151.23  ADJ $59.31  PD $80.98  PT $70.25    T3
+TOTAL PAID $80.98 | TOTAL PATIENT $70.25 | TOTAL ADJUSTMENT $59.31
+Payment (EFT) received: $80.98

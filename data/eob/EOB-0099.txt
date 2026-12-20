@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-825341 | Patient: Alex Patel | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-06
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D6240 on tooth #3. Dentist charged $1,169.28; plan allows $736.47; adjustment $432.81; we paid $368.23; you owe $368.24. 
+TOTAL PAID $368.23 | TOTAL PATIENT $368.24 | TOTAL ADJUSTMENT $432.81
+Payment (EFT) received: $368.23

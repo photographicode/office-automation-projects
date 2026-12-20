@@ -1,0 +1,7 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-343874 | Patient: Alex Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-04-05
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D4341 on tooth #30. Dentist charged $297.53; plan allows $187.58; adjustment $109.95; we paid $150.06; you owe $37.52. 
+Line 2: procedure D0150. Dentist charged $100.72; plan allows $61.54; adjustment $39.18; we paid $61.54; you owe $0.00. 
+TOTAL PAID $211.60 | TOTAL PATIENT $37.52 | TOTAL ADJUSTMENT $149.13
+Payment (EFT) received: $211.60

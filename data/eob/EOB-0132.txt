@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-215708 | Patient: Avery Haddad | Provider: Maple Street Dental (fictional) | Service date 2026-10-08
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 15 | $1,196.68 | $730.69 | $465.99 | $438.41 | $292.28 | 
+D2740 | 5 | $1,243.31 | $782.49 | $460.82 | $0.00 | $782.49 | CARC B5 frequency limit exceeded
+TOTAL PAID $438.41 | TOTAL PATIENT $1,074.77 | TOTAL ADJUSTMENT $926.81
+Payment (EFT) received: $428.41

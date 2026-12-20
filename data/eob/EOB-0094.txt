@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-439688 | Patient: Jamie Patel | Provider: Maple Street Dental (fictional) | Service date 2026-02-24
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D1206. Dentist charged $44.71; plan allows $34.46; adjustment $10.25; we paid $34.46; you owe $0.00. 
+Line 2: procedure D6240 on tooth #20. Dentist charged $1,130.06; plan allows $851.61; adjustment $278.45; we paid $510.96; you owe $340.65. 
+Line 3: procedure D2740 on tooth #15. Dentist charged $1,254.68; plan allows $1,040.46; adjustment $214.22; we paid $0.00; you owe $1,040.46. CARC B5 frequency limit exceeded
+Line 4: procedure D1110. Dentist charged $126.29; plan allows $89.32; adjustment $36.97; we paid $89.32; you owe $0.00. 
+Line 5: procedure D0120. Dentist charged $62.41; plan allows $40.28; adjustment $22.13; we paid $40.28; you owe $0.00. 
+TOTAL PAID $675.02 | TOTAL PATIENT $1,381.11 | TOTAL ADJUSTMENT $562.02
+Payment (EFT) received: $675.02

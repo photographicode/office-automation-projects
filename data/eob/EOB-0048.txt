@@ -1,0 +1,9 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-220668 | Patient: Alex Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-10-09
+Coverage: preventive 100% / basic 80% / major 50%
+D0274  $70.05  ALLOWED $60.94  ADJ $9.11  PD $10.94  PT $50.00    T0
+D2740  $1,203.08  ALLOWED $892.30  ADJ $310.78  PD $446.15  PT $446.15    T3
+D1110  $118.37  ALLOWED $76.36  ADJ $42.01  PD $76.36  PT $0.00    T0
+D6240  $1,117.12  ALLOWED $788.14  ADJ $328.98  PD $394.07  PT $394.07    T17
+TOTAL PAID $927.52 | TOTAL PATIENT $890.22 | TOTAL ADJUSTMENT $690.88
+Payment (EFT) received: $927.52

@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-609938 | Patient: Riley Patel | Provider: Harbor Family Dentistry (fictional) | Service date 2026-09-20
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $90.88 | $79.73 | $11.15 | $29.73 | $50.00 | 
+TOTAL PAID $29.73 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $11.15
+Payment (EFT) received: $29.73

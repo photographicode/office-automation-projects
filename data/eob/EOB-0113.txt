@@ -1,0 +1,10 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-996876 | Patient: Avery Haddad | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-16
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D7140 | 6 | $252.11 | $221.54 | $30.57 | $155.07 | $66.47 | 
+D0274 | - | $76.13 | $49.16 | $26.97 | $49.16 | $0.00 | 
+D2392 | 13 | $271.02 | $165.64 | $105.38 | $115.94 | $49.70 | 
+D1110 | - | $131.35 | $78.91 | $52.44 | $78.91 | $0.00 | 
+TOTAL PAID $399.08 | TOTAL PATIENT $116.17 | TOTAL ADJUSTMENT $215.36
+Payment (EFT) received: $399.08

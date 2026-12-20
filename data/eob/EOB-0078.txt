@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-344178 | Patient: Avery Patel | Provider: Harbor Family Dentistry (fictional) | Service date 2026-09-18
+Coverage: preventive 100% / basic 80% / major 60%
+D2392  $277.22  ALLOWED $224.56  ADJ $52.66  PD $179.64  PT $44.92    T15
+D1206  $42.85  ALLOWED $33.84  ADJ $9.01  PD $33.84  PT $0.00    T0
+D1110  $136.22  ALLOWED $104.09  ADJ $32.13  PD $0.00  PT $104.09  CARC B5 frequency limit exceeded  T0
+D7140  $243.36  ALLOWED $182.54  ADJ $60.82  PD $146.03  PT $36.51    T5
+TOTAL PAID $359.51 | TOTAL PATIENT $185.52 | TOTAL ADJUSTMENT $154.62
+Payment (EFT) received: $359.51

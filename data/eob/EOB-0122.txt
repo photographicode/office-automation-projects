@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-360822 | Patient: Quinn Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-09-07
+Coverage: preventive 100% / basic 70% / major 60%
+D0274  $74.74  ALLOWED $45.75  ADJ $28.99  PD $0.00  PT $45.75    T0
+D2391  $230.04  ALLOWED $159.36  ADJ $70.68  PD $108.57  PT $50.79    T23
+D2391  $199.75  ALLOWED $152.24  ADJ $47.51  PD $106.56  PT $45.68    T2
+TOTAL PAID $215.13 | TOTAL PATIENT $142.22 | TOTAL ADJUSTMENT $147.18
+Payment (EFT) received: $215.13

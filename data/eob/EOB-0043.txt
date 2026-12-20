@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-606185 | Patient: Quinn Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-06-10
+Coverage: preventive 100% / basic 80% / major 50%
+D4341  $255.93  ALLOWED $158.36  ADJ $97.57  PD $126.68  PT $31.68    T13
+D1206  $39.01  ALLOWED $33.70  ADJ $5.31  PD $33.70  PT $0.00    T0
+TOTAL PAID $160.38 | TOTAL PATIENT $31.68 | TOTAL ADJUSTMENT $102.88
+Payment (EFT) received: $160.38

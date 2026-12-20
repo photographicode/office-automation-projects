@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-568523 | Patient: Jamie Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-05-19
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2392 | 12 | $287.79 | $202.28 | $85.51 | $121.82 | $80.46 | 
+D0120 | - | $52.28 | $45.80 | $6.48 | $45.80 | $0.00 | 
+TOTAL PAID $167.62 | TOTAL PATIENT $80.46 | TOTAL ADJUSTMENT $91.99
+Payment (EFT) received: $167.62

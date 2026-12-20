@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-682687 | Patient: Taylor Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-01-28
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2391 | 18 | $213.54 | $159.10 | $54.44 | $0.00 | $159.10 | CARC N130 not a covered service
+D4341 | 20 | $260.64 | $179.22 | $81.42 | $103.37 | $75.85 | 
+TOTAL PAID $103.37 | TOTAL PATIENT $234.95 | TOTAL ADJUSTMENT $135.86
+Payment (EFT) received: $103.37

@@ -1,0 +1,11 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-566508 | Patient: Drew Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-22
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2740 | 13 | $1,303.15 | $916.73 | $386.42 | $550.03 | $366.70 | 
+D2392 | 12 | $270.25 | $230.06 | $40.19 | $161.04 | $69.02 | 
+D1206 | - | $43.14 | $30.86 | $12.28 | $30.86 | $0.00 | 
+D1206 | - | $43.41 | $26.93 | $16.48 | $26.93 | $0.00 | 
+D2740 | 1 | $1,303.77 | $859.77 | $444.00 | $515.86 | $343.91 | 
+TOTAL PAID $1,284.72 | TOTAL PATIENT $779.63 | TOTAL ADJUSTMENT $899.37
+Payment (EFT) received: $1,284.72

@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-781098 | Patient: Sam Haddad | Provider: Maple Street Dental (fictional) | Service date 2026-07-27
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0274. Dentist charged $79.49; plan allows $51.76; adjustment $27.73; we paid $1.76; you owe $50.00. 
+Line 2: procedure D1206. Dentist charged $44.58; plan allows $36.39; adjustment $8.19; we paid $36.39; you owe $0.00. 
+Line 3: procedure D2391 on tooth #6. Dentist charged $235.67; plan allows $171.80; adjustment $63.87; we paid $137.44; you owe $34.36. 
+Line 4: procedure D4341 on tooth #5. Dentist charged $257.26; plan allows $208.58; adjustment $48.68; we paid $166.86; you owe $41.72. 
+Line 5: procedure D0274. Dentist charged $79.49; plan allows $51.76; adjustment $27.73; we paid $1.76; you owe $50.00. 
+TOTAL PAID $344.21 | TOTAL PATIENT $176.08 | TOTAL ADJUSTMENT $176.20
+Payment (EFT) received: $342.45

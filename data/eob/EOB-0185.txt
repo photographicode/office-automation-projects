@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-403708 | Patient: Taylor Nguyen | Provider: Harbor Family Dentistry (fictional) | Service date 2026-05-19
+Coverage: preventive 100% / basic 70% / major 60%
+D0274  $79.89  ALLOWED $53.94  ADJ $25.95  PD $3.94  PT $50.00    T0
+D2392  $271.31  ALLOWED $195.87  ADJ $75.44  PD $137.10  PT $58.77    T2
+TOTAL PAID $121.04 | TOTAL PATIENT $108.77 | TOTAL ADJUSTMENT $101.39
+Payment (EFT) received: $141.04

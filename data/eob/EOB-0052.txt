@@ -1,0 +1,6 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-266950 | Patient: Quinn Tanaka | Provider: Maple Street Dental (fictional) | Service date 2026-04-06
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0120. Dentist charged $52.92; plan allows $32.12; adjustment $20.80; we paid $0.00; you owe $37.12. 
+TOTAL PAID $0.00 | TOTAL PATIENT $37.12 | TOTAL ADJUSTMENT $20.80
+Payment (EFT) received: $0.00

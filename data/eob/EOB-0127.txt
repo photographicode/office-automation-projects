@@ -1,0 +1,7 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-789291 | Patient: Quinn Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-01-05
+Coverage: preventive 100% / basic 80% / major 50%
+D0274  $73.91  ALLOWED $61.74  ADJ $12.17  PD $61.74  PT $0.00    T0
+D2391  $217.27  ALLOWED $163.13  ADJ $54.14  PD $130.50  PT $32.63    T10
+TOTAL PAID $192.24 | TOTAL PATIENT $32.63 | TOTAL ADJUSTMENT $66.31
+Payment (EFT) received: $192.24

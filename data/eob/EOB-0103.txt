@@ -1,0 +1,9 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-351851 | Patient: Riley Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-08-10
+Coverage: preventive 100% / basic 70% / major 60%
+D1110  $124.45  ALLOWED $84.39  ADJ $40.06  PD $0.00  PT $84.39  CARC 119 annual maximum reached  T0
+D1110  $130.94  ALLOWED $81.96  ADJ $48.98  PD $81.96  PT $0.00    T0
+D0274  $74.26  ALLOWED $54.26  ADJ $20.00  PD $54.26  PT $0.00    T0
+D1110  $124.45  ALLOWED $84.39  ADJ $40.06  PD $0.00  PT $84.39  CARC 119 annual maximum reached  T0
+TOTAL PAID $136.22 | TOTAL PATIENT $168.78 | TOTAL ADJUSTMENT $149.10
+Payment (EFT) received: $136.22

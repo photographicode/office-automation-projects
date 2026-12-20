@@ -1,0 +1,22 @@
+# Practice projects: letting software do slow office work, and proving it got it right
+
+Every project here is practice work I did on my own. None of it is client work. All documents, patients, insurers, portals and leads are made up. I have not worked in a dental office or for an insurer, and nothing here says I have.
+
+The idea behind all of it is the same. A person spends hours copying numbers between documents and websites. Software can do the copying. What matters is the part after: checking the result with plain code, handling the cases where something goes wrong, and handing anything doubtful to a person instead of guessing.
+
+| Folder | What it is | What I measured |
+|---|---|---|
+| [`checker-app`](checker-app) | Reads a fictional dental payment statement with a local model, checks the arithmetic with plain code, and sorts doubtful ones into a review queue by urgency. Denied lines become follow-up work. | 9 tests pass. The check flags exactly the 55 of 200 statements with a planted mistake and passes the other 145. |
+| [`payment-ledger`](payment-ledger) | The step after the checker: approved statements become double-entry ledger entries in Postgres SQL. Safe to send twice, refuses anything out of balance, never edits history. | 28 tests pass. The same 10 scenarios run on PGlite and on a real PostgreSQL 18.7 server. On the server, 20 simultaneous deliveries of one statement post exactly once, a login that does not own the tables cannot switch the rules off, and the rows survive a full server restart. In the demo 145 statements post, the 55 flagged ones are refused even after a person approves them by mistake, and debits equal credits ($140,299.80). Earlier I broke five rules on purpose and each break made a test fail; the server tests have not had that check yet. One machine, one server version. |
+| [`bakeoff`](bakeoff) | The same statements and plan summaries given to several models, scored field by field. Every wrong answer is kept, so each score can be checked by hand. | Write-up with the numbers and the limits: [`bakeoff/FINDINGS.md`](bakeoff/FINDINGS.md). Full table: [`bakeoff/RESULTS.md`](bakeoff/RESULTS.md). Per-document results are in `bakeoff/results`. |
+| [`insurer-portal-agent`](insurer-portal-agent) | A browser agent that signs in to a fictional insurer site, looks up members and reads benefits. The site expires sessions and fails on purpose. | 40 of 40 members read right, 6 retries, 3 re-logins. When the page layout changed it handed all 10 members to a person and guessed nothing. 3 tests pass. |
+| [`n8n-lead-intake`](n8n-lead-intake) | An n8n workflow: web form, input checks, a local model sorts the lead hot, warm or cold, a person gets a draft reply. | 8 made-up leads through the real workflow, all handled right. 6 unit tests pass. The model called one spam message "warm", and the README says so. |
+| [`subtitle-wer`](subtitle-wer) | Scores a speech-to-text tool on known sentences with word error rate. | 2.6% word error rate on 684 words of computer-made English speech, and the worst clips shown. Real recordings will score worse; the README explains why. |
+| [`caption-qa`](caption-qa) | Plain-code checks on a subtitle file (line length, reading speed, time on screen, overlaps, gaps, empty text) and on the loudness of the video. No AI. | 28 tests pass. On a 120-caption file with 22 planted defects it reports exactly those 22 and nothing else. Ten deliberate breaks of the code each made a test fail. Not tested on Malayalam or Hindi, which the README explains. |
+| [`silence-cutter`](silence-cutter) | Finds silences in a video with ffmpeg, cuts them out frame by frame, then checks its own output: length matches the plan, no long silence is left, and picture and sound stay in step. | 38 tests pass. Twenty deliberate breaks of the code were all caught. Building the 60-cut test exposed a real bug (output 0.64 s longer than planned) that is now fixed. Tested on generated tones and flat colours with ffmpeg 9.1, not on real speech or camera footage. |
+| [`data`](data) | The generator for the made-up documents, with a fixed seed and answer keys. | The generator checks that its own answer keys are consistent. |
+
+## How to read these
+Each folder has its own README that says what was run, what was not, and what the limits are. If a number is not in a README, I did not measure it.
+
+Every number here comes from running the code. Checking my own work found real mistakes, including one in the scoring code, which is described in `bakeoff`.

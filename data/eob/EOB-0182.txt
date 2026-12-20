@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-974428 | Patient: Casey Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-06-16
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D0150. Dentist charged $99.31; plan allows $73.81; adjustment $25.50; we paid $73.81; you owe $0.00. 
+Line 2: procedure D7140 on tooth #13. Dentist charged $249.43; plan allows $164.48; adjustment $84.95; we paid $115.13; you owe $49.35. 
+TOTAL PAID $188.94 | TOTAL PATIENT $49.35 | TOTAL ADJUSTMENT $110.45
+Payment (EFT) received: $188.94

@@ -1,0 +1,6 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-187810 | Patient: Riley Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-03-14
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D1206. Dentist charged $45.50; plan allows $35.38; adjustment $10.12; we paid $35.38; you owe $0.00. 
+TOTAL PAID $35.38 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $10.12
+Payment (EFT) received: $35.38

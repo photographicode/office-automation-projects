@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-307950 | Patient: Quinn Tanaka | Provider: Lakeside Smiles (fictional) | Service date 2026-06-04
+Coverage: preventive 100% / basic 70% / major 50%
+D4341  $280.38  ALLOWED $218.04  ADJ $62.34  PD $117.62  PT $100.42    T13
+D2391  $231.68  ALLOWED $158.52  ADJ $73.16  PD $110.96  PT $47.56    T5
+D2740  $1,249.18  ALLOWED $982.41  ADJ $266.77  PD $491.20  PT $491.21    T3
+TOTAL PAID $719.78 | TOTAL PATIENT $639.19 | TOTAL ADJUSTMENT $402.27
+Payment (EFT) received: $719.78

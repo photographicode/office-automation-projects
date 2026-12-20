@@ -1,0 +1,6 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-892489 | Patient: Taylor Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-04-04
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D1206. Dentist charged $40.17; plan allows $34.29; adjustment $5.88; we paid $34.29; you owe $0.00. 
+TOTAL PAID $34.29 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $5.88
+Payment (EFT) received: $4.29

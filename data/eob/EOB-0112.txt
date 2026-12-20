@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-242965 | Patient: Morgan Patel | Provider: Maple Street Dental (fictional) | Service date 2026-03-10
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0274 | - | $79.96 | $59.73 | $20.23 | $9.73 | $50.00 | 
+D6240 | 21 | $1,082.06 | $886.95 | $195.11 | $443.47 | $443.48 | 
+D2392 | 24 | $276.33 | $229.65 | $46.68 | $160.75 | $68.90 | 
+TOTAL PAID $613.95 | TOTAL PATIENT $562.38 | TOTAL ADJUSTMENT $262.02
+Payment (EFT) received: $613.95

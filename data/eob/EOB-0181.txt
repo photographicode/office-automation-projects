@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-247308 | Patient: Casey Moreau | Provider: Maple Street Dental (fictional) | Service date 2026-07-26
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D0120. Dentist charged $61.68; plan allows $43.35; adjustment $18.33; we paid $43.35; you owe $0.00. 
+Line 2: procedure D0274. Dentist charged $76.29; plan allows $46.10; adjustment $30.19; we paid $46.10; you owe $0.00. 
+Line 3: procedure D0150. Dentist charged $98.78; plan allows $82.78; adjustment $16.00; we paid $82.78; you owe $0.00. 
+TOTAL PAID $172.23 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $64.52
+Payment (EFT) received: $172.23

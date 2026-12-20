@@ -1,0 +1,69 @@
+{
+  "name": "Lead intake: validate, qualify with a local model, save, daily report",
+  "active": true,
+  "nodes": [
+    {
+      "parameters": { "httpMethod": "POST", "path": "lead", "responseMode": "responseNode", "options": {} },
+      "id": "n1", "name": "Lead form webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0], "webhookId": "lead-intake-demo"
+    },
+    {
+      "parameters": {
+        "jsCode": "const b = $json.body || {};\nconst errors = [];\nif (!b.name || String(b.name).trim().length < 2) errors.push('name');\nif (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(String(b.email || ''))) errors.push('email');\nif (!b.message || String(b.message).trim().length < 5) errors.push('message');\nreturn [{ json: { valid: errors.length === 0, errors, lead: {\n  name: String(b.name || '').trim().slice(0, 100),\n  email: String(b.email || '').trim().toLowerCase().slice(0, 120),\n  phone: String(b.phone || '').slice(0, 30),\n  message: String(b.message || '').trim().slice(0, 1000),\n  source: String(b.source || 'web').slice(0, 40),\n  received_at: new Date().toISOString()\n} } }];"
+      },
+      "id": "n2", "name": "Validate", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [220, 0]
+    },
+    {
+      "parameters": { "conditions": { "boolean": [ { "value1": "={{ $json.valid }}", "value2": true } ] } },
+      "id": "n3", "name": "Is valid?", "type": "n8n-nodes-base.if", "typeVersion": 1, "position": [440, 0]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: false, problems: $json.errors }) }}",
+        "options": { "responseCode": 400 }
+      },
+      "id": "n4", "name": "Reply 400", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [660, 140]
+    },
+    {
+      "parameters": {
+        "method": "POST", "url": "http://127.0.0.1:11434/api/chat", "sendBody": true, "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'qwen3.5:2b', stream: false, think: false, options: { temperature: 0 }, format: { type: 'object', properties: { score: { type: 'string', enum: ['hot', 'warm', 'cold'] }, reason: { type: 'string' }, next_step: { type: 'string' } }, required: ['score', 'reason', 'next_step'] }, messages: [ { role: 'user', content: 'You sort sales leads for a small web design studio. hot = clear need, budget or deadline mentioned. warm = interested but vague. cold = unrelated, spam or just browsing. Give the score, one short reason, and one next step for the owner. Lead message: ' + $json.lead.message } ] }) }}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "n5", "name": "Qualify with local model", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [660, -60], "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const lead = $('Validate').first().json.lead;\nlet q = { score: 'needs_human', reason: 'model unavailable or answered nonsense', next_step: 'Read the message yourself.' };\ntry {\n  const o = JSON.parse($json.message.content);\n  if (['hot', 'warm', 'cold'].includes(o.score) && o.reason && o.next_step) q = { score: o.score, reason: String(o.reason).slice(0, 300), next_step: String(o.next_step).slice(0, 300) };\n} catch (e) { /* keep the safe default: a person looks at it */ }\nconst draft = `Hi ${lead.name.split(' ')[0]}, thanks for getting in touch. ` + (q.score === 'cold' ? 'We may not be the right fit, but we are happy to answer any questions.' : 'We would like to talk about your project. When is a good time for a short call?') + ' (DRAFT: a person reviews and sends this. Nothing is sent automatically.)';\nconst row = { ...lead, score: q.score, reason: q.reason, next_step: q.next_step, draft };\nrequire('fs').appendFileSync('leads.jsonl', JSON.stringify(row) + '\\n');\nreturn [{ json: row }];"
+      },
+      "id": "n6", "name": "Check answer, draft, save", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [880, -60]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, score: $json.score, next_step: $json.next_step }) }}",
+        "options": { "responseCode": 200 }
+      },
+      "id": "n7", "name": "Reply 200", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [1100, -60]
+    },
+    {
+      "parameters": { "rule": { "interval": [ { "field": "days", "triggerAtHour": 8 } ] } },
+      "id": "n8", "name": "Every morning 8 AM", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.2, "position": [0, 360]
+    },
+    {
+      "parameters": {
+        "jsCode": "const fs = require('fs');\nconst rows = fs.existsSync('leads.jsonl') ? fs.readFileSync('leads.jsonl', 'utf8').split('\\n').filter(Boolean).map((l) => JSON.parse(l)) : [];\nconst since = Date.now() - 24 * 3600 * 1000;\nconst day = rows.filter((r) => Date.parse(r.received_at) >= since);\nconst count = (s) => day.filter((r) => r.score === s).length;\nconst md = `# Lead report ${new Date().toISOString().slice(0, 10)}\\n\\nLast 24 hours: ${day.length} leads. hot ${count('hot')}, warm ${count('warm')}, cold ${count('cold')}, needs a person ${count('needs_human')}.\\n\\n` + day.filter((r) => r.score === 'hot' || r.score === 'needs_human').map((r) => `- ${r.name} <${r.email}> (${r.score}): ${r.next_step}`).join('\\n') + '\\n';\nfs.writeFileSync('daily-report.md', md);\nreturn [{ json: { total: rows.length, last24h: day.length } }];"
+      },
+      "id": "n9", "name": "Write daily report", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [220, 360]
+    }
+  ],
+  "connections": {
+    "Lead form webhook": { "main": [ [ { "node": "Validate", "type": "main", "index": 0 } ] ] },
+    "Validate": { "main": [ [ { "node": "Is valid?", "type": "main", "index": 0 } ] ] },
+    "Is valid?": { "main": [ [ { "node": "Qualify with local model", "type": "main", "index": 0 } ], [ { "node": "Reply 400", "type": "main", "index": 0 } ] ] },
+    "Qualify with local model": { "main": [ [ { "node": "Check answer, draft, save", "type": "main", "index": 0 } ] ] },
+    "Check answer, draft, save": { "main": [ [ { "node": "Reply 200", "type": "main", "index": 0 } ] ] },
+    "Every morning 8 AM": { "main": [ [ { "node": "Write daily report", "type": "main", "index": 0 } ] ] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

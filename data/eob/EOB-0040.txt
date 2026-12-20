@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-139273 | Patient: Sam Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-09-28
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D7140 | 1 | $246.23 | $201.16 | $45.07 | $105.81 | $95.35 | 
+D0150 | - | $102.36 | $81.75 | $20.61 | $81.75 | $0.00 | 
+TOTAL PAID $187.56 | TOTAL PATIENT $95.35 | TOTAL ADJUSTMENT $65.68
+Payment (EFT) received: $187.56

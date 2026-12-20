@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-231613 | Patient: Jordan Tanaka | Provider: Lakeside Smiles (fictional) | Service date 2026-09-07
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D7140 on tooth #29. Dentist charged $249.56; plan allows $215.56; adjustment $34.00; we paid $115.89; you owe $99.67. 
+Line 2: procedure D2740 on tooth #14. Dentist charged $1,377.59; plan allows $1,032.78; adjustment $344.81; we paid $619.66; you owe $413.12. 
+TOTAL PAID $735.55 | TOTAL PATIENT $512.79 | TOTAL ADJUSTMENT $378.81
+Payment (EFT) received: $735.55

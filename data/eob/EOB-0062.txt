@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-624798 | Patient: Casey Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-03-05
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D1206. Dentist charged $41.47; plan allows $27.16; adjustment $14.31; we paid $0.00; you owe $27.16. 
+Line 2: procedure D0150. Dentist charged $95.58; plan allows $81.03; adjustment $14.55; we paid $58.19; you owe $22.84. 
+Line 3: procedure D0120. Dentist charged $56.63; plan allows $46.52; adjustment $10.11; we paid $46.52; you owe $0.00. 
+TOTAL PAID $104.71 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $38.97
+Payment (EFT) received: $104.71

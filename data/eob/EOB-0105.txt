@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-396080 | Patient: Jamie Okafor | Provider: Maple Street Dental (fictional) | Service date 2026-05-01
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $103.44 | $84.54 | $18.90 | $84.54 | $0.00 | 
+D1110 | - | $129.90 | $81.90 | $48.00 | $81.90 | $0.00 | 
+D2391 | 20 | $233.31 | $189.53 | $43.78 | $151.62 | $37.91 | 
+D0150 | - | $94.55 | $60.06 | $34.49 | $60.06 | $0.00 | 
+TOTAL PAID $378.12 | TOTAL PATIENT $37.91 | TOTAL ADJUSTMENT $145.17
+Payment (EFT) received: $378.12

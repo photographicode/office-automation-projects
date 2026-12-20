@@ -1,0 +1,6 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-262331 | Patient: Casey Silva | Provider: Harbor Family Dentistry (fictional) | Service date 2026-06-14
+Coverage: preventive 100% / basic 70% / major 60%
+D2740  $1,229.74  ALLOWED $793.65  ADJ $436.09  PD $476.19  PT $317.46    T1
+TOTAL PAID $476.19 | TOTAL PATIENT $317.46 | TOTAL ADJUSTMENT $436.09
+Payment (EFT) received: $476.19

@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-704985 | Patient: Morgan Haddad | Provider: Maple Street Dental (fictional) | Service date 2026-09-14
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D0274. Dentist charged $79.10; plan allows $52.60; adjustment $26.50; we paid $52.60; you owe $0.00. 
+Line 2: procedure D2391 on tooth #15. Dentist charged $215.46; plan allows $159.09; adjustment $56.37; we paid $127.27; you owe $31.82. 
+Line 3: procedure D6240 on tooth #26. Dentist charged $1,092.28; plan allows $736.72; adjustment $355.56; we paid $0.00; you owe $736.72. CARC 119 annual maximum reached
+Line 4: procedure D2740 on tooth #22. Dentist charged $1,240.98; plan allows $771.61; adjustment $469.37; we paid $385.80; you owe $385.81. 
+TOTAL PAID $565.67 | TOTAL PATIENT $1,154.35 | TOTAL ADJUSTMENT $907.80
+Payment (EFT) received: $565.67

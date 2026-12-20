@@ -1,0 +1,11 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-833183 | Patient: Casey Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-11-17
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D4341 | 4 | $272.08 | $222.40 | $49.68 | $120.68 | $101.72 | 
+D1110 | - | $118.59 | $72.55 | $46.04 | $72.55 | $0.00 | 
+D7140 | 29 | $244.33 | $198.59 | $45.74 | $139.01 | $59.58 | 
+D2391 | 18 | $225.22 | $167.01 | $58.21 | $116.90 | $50.11 | 
+D7140 | 16 | $241.87 | $199.79 | $42.08 | $139.85 | $59.94 | 
+TOTAL PAID $588.99 | TOTAL PATIENT $271.35 | TOTAL ADJUSTMENT $241.75
+Payment (EFT) received: $588.99

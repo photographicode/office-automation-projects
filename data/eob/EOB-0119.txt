@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-350924 | Patient: Reese Tanaka | Provider: Lakeside Smiles (fictional) | Service date 2026-02-20
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D2740 on tooth #24. Dentist charged $1,167.53; plan allows $938.57; adjustment $228.96; we paid $444.28; you owe $494.29. 
+Line 2: procedure D2391 on tooth #8. Dentist charged $233.27; plan allows $188.03; adjustment $45.24; we paid $0.00; you owe $188.03. CARC B5 frequency limit exceeded
+TOTAL PAID $444.28 | TOTAL PATIENT $682.32 | TOTAL ADJUSTMENT $274.20
+Payment (EFT) received: $444.28

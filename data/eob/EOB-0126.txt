@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-432285 | Patient: Morgan Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-04-09
+Coverage: preventive 100% / basic 80% / major 50%
+D6240  $1,237.59  ALLOWED $964.29  ADJ $273.30  PD $482.14  PT $482.15    T14
+D2391  $213.22  ALLOWED $172.66  ADJ $40.56  PD $138.12  PT $34.54    T26
+D2740  $1,302.95  ALLOWED $904.99  ADJ $397.96  PD $0.00  PT $904.99  CARC B5 frequency limit exceeded  T3
+D0150  $102.14  ALLOWED $70.85  ADJ $31.29  PD $70.85  PT $0.00    T0
+D2740  $1,235.89  ALLOWED $1,066.90  ADJ $168.99  PD $533.45  PT $533.45    T2
+TOTAL PAID $1,224.56 | TOTAL PATIENT $1,955.13 | TOTAL ADJUSTMENT $912.10
+Payment (EFT) received: $1,224.56

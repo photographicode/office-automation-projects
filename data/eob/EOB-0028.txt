@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-874931 | Patient: Drew Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-10-25
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 9 | $1,236.28 | $909.85 | $326.43 | $515.91 | $393.94 | 
+D0274 | - | $73.11 | $50.90 | $22.21 | $50.90 | $0.00 | 
+TOTAL PAID $566.81 | TOTAL PATIENT $393.94 | TOTAL ADJUSTMENT $348.64
+Payment (EFT) received: $566.81

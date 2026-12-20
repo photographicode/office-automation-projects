@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-178101 | Patient: Jamie Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-05-25
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D1110 | - | $122.20 | $106.18 | $16.02 | $106.18 | $25.00 | 
+D1110 | - | $129.38 | $100.02 | $29.36 | $100.02 | $0.00 | 
+D2740 | 20 | $1,174.08 | $727.26 | $446.82 | $0.00 | $727.26 | CARC B5 frequency limit exceeded
+D0150 | - | $91.46 | $56.58 | $34.88 | $0.00 | $56.58 | CARC B5 frequency limit exceeded
+TOTAL PAID $206.20 | TOTAL PATIENT $808.84 | TOTAL ADJUSTMENT $527.08
+Payment (EFT) received: $206.20

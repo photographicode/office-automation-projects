@@ -1,0 +1,150 @@
+{"id": "PLAN-001", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 13.6}
+{"id": "PLAN-002", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.2}
+{"id": "PLAN-003", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-004", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-005", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 10.8}
+{"id": "PLAN-006", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-007", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-008", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-009", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.6}
+{"id": "PLAN-010", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"]], "parse_ok": true, "secs": 12.5}
+{"id": "PLAN-011", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.1}
+{"id": "PLAN-012", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-013", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-014", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.6}
+{"id": "PLAN-015", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-016", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-017", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-018", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-019", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.3}
+{"id": "PLAN-020", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-021", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-022", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.6}
+{"id": "PLAN-023", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-024", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-025", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 40], ["major_pct", 40, 100]], "parse_ok": true, "secs": 11.7}
+{"id": "PLAN-026", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 40]], "parse_ok": true, "secs": 10.4}
+{"id": "PLAN-027", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-028", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 10.4}
+{"id": "PLAN-029", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.4}
+{"id": "PLAN-030", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.2}
+{"id": "PLAN-031", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100], ["major_pct", 50, 70]], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-032", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 60]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-033", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-034", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-035", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.5}
+{"id": "PLAN-036", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-037", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.2}
+{"id": "PLAN-038", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-039", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.7}
+{"id": "PLAN-040", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-041", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-042", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-043", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.6}
+{"id": "PLAN-044", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.1}
+{"id": "PLAN-045", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 10.4}
+{"id": "PLAN-046", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-047", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 40]], "parse_ok": true, "secs": 13.1}
+{"id": "PLAN-048", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.1}
+{"id": "PLAN-049", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-050", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.9}
+{"id": "PLAN-051", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.6}
+{"id": "PLAN-052", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-053", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.6}
+{"id": "PLAN-054", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.7}
+{"id": "PLAN-055", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 10.5}
+{"id": "PLAN-056", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 90, 100], ["major_pct", 50, 90]], "parse_ok": true, "secs": 9.8}
+{"id": "PLAN-057", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"]], "parse_ok": true, "secs": 10.8}
+{"id": "PLAN-058", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 80], ["major_pct", 50, 80]], "parse_ok": true, "secs": 10.8}
+{"id": "PLAN-059", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-060", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-061", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-062", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.2}
+{"id": "PLAN-063", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-064", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.2}
+{"id": "PLAN-065", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 10.4}
+{"id": "PLAN-066", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 10.4}
+{"id": "PLAN-067", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 11.3}
+{"id": "PLAN-068", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-069", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.9}
+{"id": "PLAN-070", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 40], ["major_pct", 40, 100]], "parse_ok": true, "secs": 10.6}
+{"id": "PLAN-071", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-072", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-073", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-074", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 10.1}
+{"id": "PLAN-075", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-076", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-077", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 10.8}
+{"id": "PLAN-078", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100], ["major_pct", 60, 70]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-079", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 40], ["major_pct", 40, 100]], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-080", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.2}
+{"id": "PLAN-081", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.5}
+{"id": "PLAN-082", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.2}
+{"id": "PLAN-083", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-084", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.5}
+{"id": "PLAN-085", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 18.1}
+{"id": "PLAN-086", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 18.4}
+{"id": "PLAN-087", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 16.3}
+{"id": "PLAN-088", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 17.2}
+{"id": "PLAN-089", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 17.3}
+{"id": "PLAN-090", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-091", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 13.4}
+{"id": "PLAN-092", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.9}
+{"id": "PLAN-093", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 100]], "parse_ok": true, "secs": 12.9}
+{"id": "PLAN-094", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.3}
+{"id": "PLAN-095", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.5}
+{"id": "PLAN-096", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-097", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 60]], "parse_ok": true, "secs": 10.7}
+{"id": "PLAN-098", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-099", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-100", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 50], ["major_pct", 50, 100]], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-101", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100], ["major_pct", 50, 70]], "parse_ok": true, "secs": 10.7}
+{"id": "PLAN-102", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-103", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.6}
+{"id": "PLAN-104", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-105", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 10.9}
+{"id": "PLAN-106", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 10.8}
+{"id": "PLAN-107", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 40]], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-108", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-109", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.0}
+{"id": "PLAN-110", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.5}
+{"id": "PLAN-111", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.3}
+{"id": "PLAN-112", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"]], "parse_ok": true, "secs": 12.8}
+{"id": "PLAN-113", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 13.5}
+{"id": "PLAN-114", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 100]], "parse_ok": true, "secs": 11.3}
+{"id": "PLAN-115", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 11.7}
+{"id": "PLAN-116", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.6}
+{"id": "PLAN-117", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.3}
+{"id": "PLAN-118", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 14.1}
+{"id": "PLAN-119", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-120", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-121", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 12.4}
+{"id": "PLAN-122", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 13.2}
+{"id": "PLAN-123", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.3}
+{"id": "PLAN-124", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["preventive_pct", 100, 80]], "parse_ok": true, "secs": 12.8}
+{"id": "PLAN-125", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 11.9}
+{"id": "PLAN-126", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.2}
+{"id": "PLAN-127", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.5}
+{"id": "PLAN-128", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 40]], "parse_ok": true, "secs": 10.7}
+{"id": "PLAN-129", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 60], ["major_pct", 60, 100]], "parse_ok": true, "secs": 11.6}
+{"id": "PLAN-130", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"]], "parse_ok": true, "secs": 11.9}
+{"id": "PLAN-131", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"]], "parse_ok": true, "secs": 12.3}
+{"id": "PLAN-132", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 12.6}
+{"id": "PLAN-133", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.4}
+{"id": "PLAN-134", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.8}
+{"id": "PLAN-135", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.9}
+{"id": "PLAN-136", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 100]], "parse_ok": true, "secs": 11.2}
+{"id": "PLAN-137", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 8, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80]], "parse_ok": true, "secs": 12.3}
+{"id": "PLAN-138", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.3}
+{"id": "PLAN-139", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.7}
+{"id": "PLAN-140", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.0}
+{"id": "PLAN-141", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 6, "fields_all": 10, "exact": false, "wrong": [["plan_type", "Indemnity", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 80, 40], ["major_pct", 40, 100]], "parse_ok": true, "secs": 10.2}
+{"id": "PLAN-142", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-143", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 9, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"]], "parse_ok": true, "secs": 12.1}
+{"id": "PLAN-144", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 13.0}
+{"id": "PLAN-145", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 7, "fields_all": 10, "exact": false, "wrong": [["plan_type", "PPO", "HMO"], ["preventive_pct", 100, 80], ["basic_pct", 70, 100]], "parse_ok": true, "secs": 12.6}
+{"id": "PLAN-146", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 13.2}
+{"id": "PLAN-147", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 13.1}
+{"id": "PLAN-148", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.7}
+{"id": "PLAN-149", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 12.6}
+{"id": "PLAN-150", "model": "qwen3.5:2b", "task": "plan", "fields_ok": 10, "fields_all": 10, "exact": true, "wrong": [], "parse_ok": true, "secs": 11.5}

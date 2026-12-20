@@ -1,0 +1,6 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-639214 | Patient: Jamie Nguyen | Provider: Lakeside Smiles (fictional) | Service date 2026-01-09
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D0120. Dentist charged $52.45; plan allows $38.89; adjustment $13.56; we paid $0.00; you owe $38.89. 
+TOTAL PAID $0.00 | TOTAL PATIENT $38.89 | TOTAL ADJUSTMENT $13.56
+Payment (EFT) received: $0.00

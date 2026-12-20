@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-679175 | Patient: Drew Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-01-22
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D1110. Dentist charged $137.99; plan allows $98.26; adjustment $39.73; we paid $48.26; you owe $50.00. 
+Line 2: procedure D0150. Dentist charged $93.70; plan allows $59.24; adjustment $34.46; we paid $59.24; you owe $0.00. 
+Line 3: procedure D1110. Dentist charged $131.10; plan allows $80.14; adjustment $50.96; we paid $0.00; you owe $80.14. CARC 119 annual maximum reached
+Line 4: procedure D2392 on tooth #3. Dentist charged $277.09; plan allows $189.76; adjustment $87.33; we paid $151.80; you owe $37.96. 
+TOTAL PAID $259.30 | TOTAL PATIENT $168.10 | TOTAL ADJUSTMENT $212.48
+Payment (EFT) received: $259.30

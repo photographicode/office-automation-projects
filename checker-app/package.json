@@ -1,0 +1,13 @@
+{
+  "name": "payment-posting-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-initiated portfolio project. Reads synthetic dental payment statements with a local model, checks the arithmetic in plain code, sends doubtful ones to a person.",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node src/server.ts",
+    "demo": "node src/server.ts"
+  }
+}

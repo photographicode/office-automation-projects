@@ -1,0 +1,9 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-368038 | Patient: Avery Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-11-05
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D7140 | 22 | $242.45 | $161.60 | $80.85 | $113.12 | $48.48 | 
+D2392 | 4 | $280.16 | $211.72 | $68.44 | $0.00 | $211.72 | CARC B5 frequency limit exceeded
+D2740 | 21 | $1,182.82 | $947.54 | $235.28 | $473.77 | $473.77 | 
+TOTAL PAID $586.89 | TOTAL PATIENT $733.97 | TOTAL ADJUSTMENT $384.57
+Payment (EFT) received: $576.89

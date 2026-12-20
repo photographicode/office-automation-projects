@@ -1,0 +1,6 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-149515 | Patient: Alex Silva | Provider: Harbor Family Dentistry (fictional) | Service date 2026-10-16
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D0274. Dentist charged $71.72; plan allows $55.45; adjustment $16.27; we paid $55.45; you owe $0.00. 
+TOTAL PAID $55.45 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $16.27
+Payment (EFT) received: $55.45

@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-174807 | Patient: Reese Haddad | Provider: Harbor Family Dentistry (fictional) | Service date 2026-06-10
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $90.54 | $77.39 | $13.15 | $27.39 | $50.00 | 
+D6240 | 24 | $1,103.57 | $719.63 | $383.94 | $359.81 | $359.82 | 
+D0120 | - | $54.04 | $38.04 | $16.00 | $38.04 | $0.00 | 
+D0120 | - | $56.16 | $48.35 | $7.81 | $48.35 | $0.00 | 
+TOTAL PAID $488.59 | TOTAL PATIENT $409.82 | TOTAL ADJUSTMENT $420.90
+Payment (EFT) received: $473.59

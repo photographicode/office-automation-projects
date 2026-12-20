@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-112649 | Patient: Quinn Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-18
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0274 | - | $77.96 | $65.63 | $12.33 | $15.63 | $50.00 | 
+D2392 | 15 | $321.24 | $254.15 | $67.09 | $177.90 | $76.25 | 
+D0274 | - | $67.66 | $43.46 | $24.20 | $43.46 | $0.00 | 
+TOTAL PAID $236.99 | TOTAL PATIENT $126.25 | TOTAL ADJUSTMENT $103.62
+Payment (EFT) received: $236.99

@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-346219 | Patient: Jamie Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-11-07
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2392 | 17 | $313.77 | $209.42 | $104.35 | $167.53 | $41.89 | 
+D0120 | - | $52.80 | $41.49 | $11.31 | $41.49 | $0.00 | 
+TOTAL PAID $209.02 | TOTAL PATIENT $41.89 | TOTAL ADJUSTMENT $115.66
+Payment (EFT) received: $209.02

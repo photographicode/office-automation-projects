@@ -1,0 +1,9 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-328652 | Patient: Alex Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-06-14
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2391 | 14 | $202.19 | $128.21 | $73.98 | $89.74 | $38.47 | 
+D4341 | 27 | $249.77 | $196.26 | $53.51 | $137.38 | $58.88 | 
+D4341 | 14 | $282.86 | $246.33 | $36.53 | $172.43 | $73.90 | 
+TOTAL PAID $399.55 | TOTAL PATIENT $171.25 | TOTAL ADJUSTMENT $164.02
+Payment (EFT) received: $399.55

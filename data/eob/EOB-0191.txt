@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-213136 | Patient: Jamie Lindqvist | Provider: Lakeside Smiles (fictional) | Service date 2026-10-05
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D7140 on tooth #6. Dentist charged $255.48; plan allows $209.89; adjustment $45.59; we paid $167.91; you owe $41.98. 
+Line 2: procedure D6240 on tooth #14. Dentist charged $1,148.81; plan allows $829.36; adjustment $319.45; we paid $0.00; you owe $829.36. CARC N130 not a covered service
+TOTAL PAID $167.91 | TOTAL PATIENT $871.34 | TOTAL ADJUSTMENT $365.04
+Payment (EFT) received: $167.91

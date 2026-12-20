@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-938202 | Patient: Riley Haddad | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-10
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D2740 on tooth #20. Dentist charged $1,331.32; plan allows $1,062.31; adjustment $269.01; we paid $531.15; you owe $531.16. 
+Line 2: procedure D1206. Dentist charged $40.59; plan allows $33.91; adjustment $6.68; we paid $33.91; you owe $0.00. 
+TOTAL PAID $565.06 | TOTAL PATIENT $531.16 | TOTAL ADJUSTMENT $275.69
+Payment (EFT) received: $565.06

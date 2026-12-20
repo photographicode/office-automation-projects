@@ -1,0 +1,9 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-296470 | Patient: Jamie Lindqvist | Provider: Lakeside Smiles (fictional) | Service date 2026-09-26
+Coverage: preventive 100% / basic 70% / major 60%
+D0120  $53.04  ALLOWED $32.26  ADJ $20.78  PD $32.26  PT $0.00    T0
+D0150  $99.79  ALLOWED $77.19  ADJ $22.60  PD $77.19  PT $0.00    T0
+D4341  $251.03  ALLOWED $154.43  ADJ $96.60  PD $108.10  PT $46.33    T19
+D7140  $236.76  ALLOWED $142.56  ADJ $94.20  PD $99.79  PT $42.77    T2
+TOTAL PAID $317.34 | TOTAL PATIENT $89.10 | TOTAL ADJUSTMENT $234.18
+Payment (EFT) received: $317.34

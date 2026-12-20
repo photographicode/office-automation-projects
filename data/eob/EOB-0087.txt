@@ -1,0 +1,11 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-951007 | Patient: Riley Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-01-26
+Coverage: preventive 100% / basic 80% / major 50%
+D1206  $39.48  ALLOWED $28.49  ADJ $10.99  PD $0.00  PT $28.49    T0
+D1110  $120.64  ALLOWED $78.48  ADJ $42.16  PD $56.97  PT $21.51    T0
+D4341  $287.06  ALLOWED $229.43  ADJ $57.63  PD $183.54  PT $45.89    T6
+D0150  $107.14  ALLOWED $86.20  ADJ $20.94  PD $86.20  PT $0.00    T0
+D0274  $69.38  ALLOWED $53.52  ADJ $15.86  PD $53.52  PT $0.00    T0
+D1206  $39.48  ALLOWED $28.49  ADJ $10.99  PD $0.00  PT $28.49    T0
+TOTAL PAID $380.23 | TOTAL PATIENT $124.38 | TOTAL ADJUSTMENT $158.57
+Payment (EFT) received: $380.23

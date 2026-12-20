@@ -1,0 +1,6 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-418354 | Patient: Jamie Silva | Provider: Maple Street Dental (fictional) | Service date 2026-10-11
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D0120. Dentist charged $54.61; plan allows $44.58; adjustment $10.03; we paid $44.58; you owe $0.00. 
+TOTAL PAID $44.58 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $10.03
+Payment (EFT) received: $44.58

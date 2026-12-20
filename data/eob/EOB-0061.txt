@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-465567 | Patient: Riley Patel | Provider: Maple Street Dental (fictional) | Service date 2026-06-15
+Coverage: preventive 100% / basic 80% / major 50%
+D4341  $256.96  ALLOWED $175.86  ADJ $81.10  PD $140.68  PT $35.18    T10
+D0274  $80.14  ALLOWED $64.31  ADJ $15.83  PD $64.31  PT $0.00    T0
+D4341  $256.96  ALLOWED $175.86  ADJ $81.10  PD $140.68  PT $35.18    T10
+TOTAL PAID $345.67 | TOTAL PATIENT $70.36 | TOTAL ADJUSTMENT $178.03
+Payment (EFT) received: $204.99

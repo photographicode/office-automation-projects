@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-895452 | Patient: Jordan Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-10-03
+Coverage: preventive 100% / basic 70% / major 60%
+D4341  $265.33  ALLOWED $166.18  ADJ $99.15  PD $116.32  PT $49.86    T7
+D0150  $97.23  ALLOWED $66.57  ADJ $30.66  PD $66.57  PT $0.00    T0
+D0274  $73.41  ALLOWED $55.89  ADJ $17.52  PD $55.89  PT $0.00    T0
+D1110  $114.16  ALLOWED $70.89  ADJ $43.27  PD $70.89  PT $0.00    T0
+D2740  $1,191.33  ALLOWED $843.34  ADJ $347.99  PD $506.00  PT $337.34    T14
+TOTAL PAID $815.67 | TOTAL PATIENT $387.20 | TOTAL ADJUSTMENT $538.59
+Payment (EFT) received: $815.67

@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-126815 | Patient: Jordan Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-06-08
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D0150. Dentist charged $92.49; plan allows $78.45; adjustment $14.04; we paid $28.45; you owe $75.00. 
+TOTAL PAID $28.45 | TOTAL PATIENT $75.00 | TOTAL ADJUSTMENT $14.04
+Payment (EFT) received: $28.45

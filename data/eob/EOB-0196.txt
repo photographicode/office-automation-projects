@@ -1,0 +1,11 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-614898 | Patient: Riley Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-06-06
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D2740 on tooth #28. Dentist charged $1,339.94; plan allows $867.41; adjustment $472.53; we paid $433.70; you owe $433.71. 
+Line 2: procedure D2391 on tooth #8. Dentist charged $214.72; plan allows $182.40; adjustment $32.32; we paid $127.68; you owe $54.72. 
+Line 3: procedure D0150. Dentist charged $95.18; plan allows $76.84; adjustment $18.34; we paid $76.84; you owe $0.00. 
+Line 4: procedure D2392 on tooth #19. Dentist charged $292.47; plan allows $253.80; adjustment $38.67; we paid $177.66; you owe $76.14. 
+Line 5: procedure D7140 on tooth #13. Dentist charged $236.58; plan allows $155.32; adjustment $81.26; we paid $108.72; you owe $46.60. 
+Line 6: procedure D2740 on tooth #28. Dentist charged $1,339.94; plan allows $867.41; adjustment $472.53; we paid $433.70; you owe $433.71. 
+TOTAL PAID $1,358.30 | TOTAL PATIENT $1,044.88 | TOTAL ADJUSTMENT $1,115.65
+Payment (EFT) received: $924.60

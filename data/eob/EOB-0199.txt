@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-668954 | Patient: Alex Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-05-05
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D4341 on tooth #21. Dentist charged $284.08; plan allows $223.81; adjustment $60.27; we paid $0.00; you owe $223.81. CARC 119 annual maximum reached
+Line 2: procedure D0274. Dentist charged $78.50; plan allows $68.08; adjustment $10.42; we paid $18.08; you owe $50.00. 
+TOTAL PAID $18.08 | TOTAL PATIENT $273.81 | TOTAL ADJUSTMENT $70.69
+Payment (EFT) received: $18.08

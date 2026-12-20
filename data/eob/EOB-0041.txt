@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-529694 | Patient: Drew Patel | Provider: Maple Street Dental (fictional) | Service date 2026-07-22
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D0274. Dentist charged $75.19; plan allows $46.75; adjustment $28.44; we paid $0.00; you owe $46.75. CARC B5 frequency limit exceeded
+Line 2: procedure D4341 on tooth #10. Dentist charged $272.14; plan allows $194.38; adjustment $77.76; we paid $101.06; you owe $93.32. 
+Line 3: procedure D6240 on tooth #18. Dentist charged $1,162.47; plan allows $910.04; adjustment $252.43; we paid $455.02; you owe $455.02. 
+TOTAL PAID $556.08 | TOTAL PATIENT $595.09 | TOTAL ADJUSTMENT $358.63
+Payment (EFT) received: $556.08

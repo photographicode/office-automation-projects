@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-370102 | Patient: Jamie Haddad | Provider: Maple Street Dental (fictional) | Service date 2026-11-24
+Coverage: preventive 100% / basic 70% / major 60%
+D1110  $126.82  ALLOWED $81.73  ADJ $45.09  PD $81.73  PT $0.00    T0
+D1110  $126.38  ALLOWED $92.30  ADJ $34.08  PD $92.30  PT $0.00    T0
+D0150  $108.31  ALLOWED $77.56  ADJ $30.75  PD $77.56  PT $0.00    T0
+TOTAL PAID $251.59 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $109.92
+Payment (EFT) received: $251.59

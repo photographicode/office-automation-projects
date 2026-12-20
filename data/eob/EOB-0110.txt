@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-316460 | Patient: Casey Lindqvist | Provider: Lakeside Smiles (fictional) | Service date 2026-09-14
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D6240 on tooth #26. Dentist charged $1,191.63; plan allows $914.73; adjustment $276.90; we paid $548.83; you owe $365.90. 
+Line 2: procedure D1110. Dentist charged $116.74; plan allows $79.50; adjustment $37.24; we paid $79.50; you owe $0.00. 
+Line 3: procedure D6240 on tooth #26. Dentist charged $1,191.63; plan allows $914.73; adjustment $276.90; we paid $548.83; you owe $365.90. 
+TOTAL PAID $1,177.16 | TOTAL PATIENT $731.80 | TOTAL ADJUSTMENT $591.04
+Payment (EFT) received: $628.33

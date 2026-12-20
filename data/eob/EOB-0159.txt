@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-814663 | Patient: Taylor Moreau | Provider: Harbor Family Dentistry (fictional) | Service date 2026-09-06
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D0120. Dentist charged $58.71; plan allows $51.19; adjustment $7.52; we paid $1.19; you owe $50.00. 
+Line 2: procedure D2391 on tooth #31. Dentist charged $239.90; plan allows $156.51; adjustment $83.39; we paid $109.55; you owe $46.96. 
+Line 3: procedure D1110. Dentist charged $128.89; plan allows $110.82; adjustment $18.07; we paid $110.82; you owe $0.00. 
+TOTAL PAID $221.56 | TOTAL PATIENT $96.96 | TOTAL ADJUSTMENT $108.98
+Payment (EFT) received: $221.56

@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-798674 | Patient: Avery Silva | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-12
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D2392 on tooth #13. Dentist charged $283.27; plan allows $195.22; adjustment $88.05; we paid $136.65; you owe $58.57. 
+Line 2: procedure D0274. Dentist charged $71.97; plan allows $43.36; adjustment $28.61; we paid $43.36; you owe $0.00. 
+Line 3: procedure D0150. Dentist charged $108.20; plan allows $78.69; adjustment $29.51; we paid $78.69; you owe $0.00. 
+Line 4: procedure D1206. Dentist charged $43.89; plan allows $34.64; adjustment $9.25; we paid $34.64; you owe $0.00. 
+Line 5: procedure D4341 on tooth #17. Dentist charged $281.63; plan allows $179.62; adjustment $102.01; we paid $125.73; you owe $53.89. 
+TOTAL PAID $419.07 | TOTAL PATIENT $112.46 | TOTAL ADJUSTMENT $257.43
+Payment (EFT) received: $419.07

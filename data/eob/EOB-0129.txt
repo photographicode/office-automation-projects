@@ -1,0 +1,9 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-493810 | Patient: Drew Lindqvist | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-21
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2392 | 7 | $291.76 | $201.51 | $90.25 | $106.05 | $95.46 | 
+D6240 | 26 | $1,206.34 | $745.90 | $460.44 | $447.54 | $298.36 | 
+D6240 | 27 | $1,235.09 | $761.79 | $473.30 | $457.07 | $304.72 | 
+TOTAL PAID $1,010.66 | TOTAL PATIENT $698.54 | TOTAL ADJUSTMENT $1,023.99
+Payment (EFT) received: $1,010.66

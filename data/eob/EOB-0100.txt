@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-250918 | Patient: Morgan Patel | Provider: Maple Street Dental (fictional) | Service date 2026-04-06
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D4341 on tooth #10. Dentist charged $276.48; plan allows $233.32; adjustment $43.16; we paid $163.32; you owe $70.00. 
+Line 2: procedure D2740 on tooth #7. Dentist charged $1,187.65; plan allows $912.69; adjustment $274.96; we paid $456.34; you owe $456.35. 
+Line 3: procedure D0120. Dentist charged $53.35; plan allows $34.55; adjustment $18.80; we paid $34.55; you owe $0.00. 
+Line 4: procedure D7140 on tooth #21. Dentist charged $246.69; plan allows $203.72; adjustment $42.97; we paid $0.00; you owe $203.72. CARC 119 annual maximum reached
+TOTAL PAID $654.21 | TOTAL PATIENT $730.07 | TOTAL ADJUSTMENT $379.89
+Payment (EFT) received: $654.21

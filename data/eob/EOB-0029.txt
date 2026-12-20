@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-548185 | Patient: Jordan Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-02-06
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $94.19 | $80.40 | $13.79 | $30.40 | $50.00 | 
+D1110 | - | $124.87 | $86.55 | $38.32 | $86.55 | $0.00 | 
+TOTAL PAID $96.95 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $52.11
+Payment (EFT) received: $116.95

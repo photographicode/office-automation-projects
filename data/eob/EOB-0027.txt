@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-130420 | Patient: Drew Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-10-03
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2392 | 4 | $308.31 | $258.73 | $49.58 | $146.11 | $112.62 | 
+D6240 | 18 | $1,107.83 | $954.91 | $152.92 | $572.94 | $381.97 | 
+D2392 | 28 | $294.61 | $192.42 | $102.19 | $134.69 | $57.73 | 
+TOTAL PAID $853.74 | TOTAL PATIENT $552.32 | TOTAL ADJUSTMENT $304.69
+Payment (EFT) received: $853.74

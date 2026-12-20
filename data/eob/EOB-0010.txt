@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-253274 | Patient: Quinn Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-07-26
+Coverage: preventive 100% / basic 70% / major 60%
+D0150  $105.46  ALLOWED $91.96  ADJ $13.50  PD $91.96  PT $0.00    T0
+D2392  $307.62  ALLOWED $191.88  ADJ $115.74  PD $134.31  PT $57.57    T9
+D0120  $53.91  ALLOWED $46.00  ADJ $7.91  PD $46.00  PT $0.00    T0
+TOTAL PAID $272.27 | TOTAL PATIENT $57.57 | TOTAL ADJUSTMENT $137.15
+Payment (EFT) received: $272.27

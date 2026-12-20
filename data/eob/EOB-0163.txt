@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-724605 | Patient: Alex Tanaka | Provider: Maple Street Dental (fictional) | Service date 2026-10-20
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D1206. Dentist charged $42.86; plan allows $36.56; adjustment $6.30; we paid $36.56; you owe $0.00. 
+Line 2: procedure D2391 on tooth #24. Dentist charged $227.89; plan allows $198.93; adjustment $28.96; we paid $159.14; you owe $39.79. 
+Line 3: procedure D0120. Dentist charged $59.94; plan allows $37.17; adjustment $22.77; we paid $37.17; you owe $0.00. 
+Line 4: procedure D2391 on tooth #29. Dentist charged $208.67; plan allows $151.94; adjustment $56.73; we paid $121.55; you owe $30.39. 
+Line 5: procedure D1206. Dentist charged $42.02; plan allows $36.71; adjustment $5.31; we paid $36.71; you owe $0.00. 
+TOTAL PAID $391.13 | TOTAL PATIENT $70.18 | TOTAL ADJUSTMENT $120.07
+Payment (EFT) received: $391.13

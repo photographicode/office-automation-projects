@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-199054 | Patient: Morgan Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-08-23
+Coverage: preventive 100% / basic 70% / major 50%
+D7140  $249.10  ALLOWED $208.08  ADJ $41.02  PD $110.65  PT $97.43    T27
+D6240  $1,061.58  ALLOWED $826.30  ADJ $235.28  PD $413.15  PT $413.15    T2
+D0120  $58.95  ALLOWED $46.63  ADJ $12.32  PD $46.63  PT $0.00    T0
+D2391  $233.46  ALLOWED $146.21  ADJ $87.25  PD $102.34  PT $43.87    T10
+D0120  $54.59  ALLOWED $39.10  ADJ $15.49  PD $39.10  PT $0.00    T0
+TOTAL PAID $711.87 | TOTAL PATIENT $554.45 | TOTAL ADJUSTMENT $391.36
+Payment (EFT) received: $711.87

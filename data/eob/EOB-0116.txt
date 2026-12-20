@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-296650 | Patient: Casey Kowalski | Provider: Lakeside Smiles (fictional) | Service date 2026-11-24
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D0150. Dentist charged $93.04; plan allows $70.90; adjustment $22.14; we paid $70.90; you owe $0.00. 
+Line 2: procedure D2392 on tooth #17. Dentist charged $286.16; plan allows $190.94; adjustment $95.22; we paid $133.65; you owe $57.29. 
+Line 3: procedure D0150. Dentist charged $94.56; plan allows $82.37; adjustment $12.19; we paid $82.37; you owe $0.00. 
+Line 4: procedure D0150. Dentist charged $94.45; plan allows $78.81; adjustment $15.64; we paid $78.81; you owe $0.00. 
+TOTAL PAID $365.73 | TOTAL PATIENT $57.29 | TOTAL ADJUSTMENT $145.19
+Payment (EFT) received: $365.73

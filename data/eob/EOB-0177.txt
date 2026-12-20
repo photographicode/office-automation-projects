@@ -1,0 +1,10 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-488478 | Patient: Avery Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-03-26
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D1206. Dentist charged $43.28; plan allows $28.15; adjustment $15.13; we paid $28.15; you owe $0.00. 
+Line 2: procedure D0150. Dentist charged $106.15; plan allows $65.39; adjustment $40.76; we paid $65.39; you owe $0.00. 
+Line 3: procedure D0150. Dentist charged $101.07; plan allows $66.96; adjustment $34.11; we paid $0.00; you owe $66.96. CARC 119 annual maximum reached
+Line 4: procedure D1206. Dentist charged $44.82; plan allows $28.52; adjustment $16.30; we paid $28.52; you owe $0.00. 
+Line 5: procedure D2391 on tooth #17. Dentist charged $222.27; plan allows $144.33; adjustment $77.94; we paid $101.03; you owe $43.30. 
+TOTAL PAID $223.09 | TOTAL PATIENT $110.26 | TOTAL ADJUSTMENT $184.24
+Payment (EFT) received: $223.09

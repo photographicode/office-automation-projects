@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-335067 | Patient: Reese Rivera | Provider: Maple Street Dental (fictional) | Service date 2026-08-20
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $107.52 | $82.54 | $24.98 | $0.00 | $82.54 | CARC 119 annual maximum reached
+D1110 | - | $114.11 | $86.55 | $27.56 | $36.55 | $50.00 | 
+TOTAL PAID $36.55 | TOTAL PATIENT $132.54 | TOTAL ADJUSTMENT $52.54
+Payment (EFT) received: $36.55

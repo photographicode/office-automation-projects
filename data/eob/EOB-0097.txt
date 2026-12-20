@@ -1,0 +1,6 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-662503 | Patient: Avery Silva | Provider: Lakeside Smiles (fictional) | Service date 2026-07-01
+Coverage: preventive 100% / basic 70% / major 60%
+D0120  $55.07  ALLOWED $46.85  ADJ $8.22  PD $46.85  PT $0.00    T0
+TOTAL PAID $46.85 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $8.22
+Payment (EFT) received: $46.85

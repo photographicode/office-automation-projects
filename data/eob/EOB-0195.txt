@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-645055 | Patient: Reese Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-03
+Coverage: preventive 100% / basic 80% / major 50%
+D0274  $67.02  ALLOWED $58.62  ADJ $8.40  PD $58.62  PT $0.00    T0
+D0274  $67.38  ALLOWED $53.33  ADJ $14.05  PD $0.00  PT $53.33  CARC N130 not a covered service  T0
+D0150  $106.44  ALLOWED $83.54  ADJ $22.90  PD $83.54  PT $0.00    T0
+TOTAL PAID $142.16 | TOTAL PATIENT $53.33 | TOTAL ADJUSTMENT $45.35
+Payment (EFT) received: $132.16

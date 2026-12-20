@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-233428 | Patient: Alex Nguyen | Provider: Lakeside Smiles (fictional) | Service date 2026-05-26
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D1110. Dentist charged $135.29; plan allows $109.57; adjustment $25.72; we paid $59.57; you owe $50.00. 
+Line 2: procedure D2392 on tooth #4. Dentist charged $307.76; plan allows $202.75; adjustment $105.01; we paid $162.20; you owe $40.55. 
+Line 3: procedure D7140 on tooth #14. Dentist charged $231.26; plan allows $201.41; adjustment $29.85; we paid $161.12; you owe $40.29. 
+Line 4: procedure D0150. Dentist charged $95.39; plan allows $63.86; adjustment $31.53; we paid $63.86; you owe $0.00. 
+Line 5: procedure D7140 on tooth #2. Dentist charged $238.36; plan allows $163.84; adjustment $74.52; we paid $131.07; you owe $32.77. 
+TOTAL PAID $577.82 | TOTAL PATIENT $163.61 | TOTAL ADJUSTMENT $266.63
+Payment (EFT) received: $547.82

@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-857630 | Patient: Alex Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-08-22
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D7140 on tooth #11. Dentist charged $227.27; plan allows $175.54; adjustment $51.73; we paid $100.43; you owe $75.11. 
+Line 2: procedure D1206. Dentist charged $44.07; plan allows $27.38; adjustment $16.69; we paid $27.38; you owe $0.00. 
+Line 3: procedure D0120. Dentist charged $57.07; plan allows $37.40; adjustment $19.67; we paid $37.40; you owe $0.00. 
+Line 4: procedure D1110. Dentist charged $132.55; plan allows $86.99; adjustment $45.56; we paid $86.99; you owe $0.00. 
+Line 5: procedure D1206. Dentist charged $43.98; plan allows $38.06; adjustment $5.92; we paid $38.06; you owe $0.00. 
+TOTAL PAID $290.26 | TOTAL PATIENT $75.11 | TOTAL ADJUSTMENT $139.57
+Payment (EFT) received: $290.26

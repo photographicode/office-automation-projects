@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-483369 | Patient: Sam Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-11-10
+Coverage: preventive 100% / basic 80% / major 60%
+D7140  $244.22  ALLOWED $171.24  ADJ $72.98  PD $136.99  PT $34.25    T18
+D0274  $70.04  ALLOWED $52.96  ADJ $17.08  PD $52.96  PT $0.00    T0
+D2391  $205.82  ALLOWED $159.73  ADJ $46.09  PD $127.78  PT $31.95    T6
+D0120  $59.12  ALLOWED $37.49  ADJ $21.63  PD $37.49  PT $0.00    T0
+D1110  $127.32  ALLOWED $82.87  ADJ $44.45  PD $82.87  PT $0.00    T0
+TOTAL PAID $438.09 | TOTAL PATIENT $66.20 | TOTAL ADJUSTMENT $202.23
+Payment (EFT) received: $438.09

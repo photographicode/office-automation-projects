@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-504328 | Patient: Drew Nguyen | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-06
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D1206. Dentist charged $41.16; plan allows $28.87; adjustment $12.29; we paid $0.00; you owe $28.87. 
+TOTAL PAID $0.00 | TOTAL PATIENT $28.87 | TOTAL ADJUSTMENT $12.29
+Payment (EFT) received: $0.00

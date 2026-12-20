@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-215393 | Patient: Riley Tanaka | Provider: Lakeside Smiles (fictional) | Service date 2026-07-04
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D7140 on tooth #4. Dentist charged $260.96; plan allows $223.05; adjustment $37.91; we paid $178.44; you owe $44.61. 
+Line 2: procedure D0150. Dentist charged $93.87; plan allows $63.31; adjustment $30.56; we paid $63.31; you owe $0.00. 
+Line 3: procedure D1110. Dentist charged $136.47; plan allows $103.08; adjustment $33.39; we paid $0.00; you owe $103.08. CARC 119 annual maximum reached
+Line 4: procedure D7140 on tooth #25. Dentist charged $252.73; plan allows $191.46; adjustment $61.27; we paid $153.16; you owe $38.30. 
+TOTAL PAID $394.91 | TOTAL PATIENT $185.99 | TOTAL ADJUSTMENT $163.13
+Payment (EFT) received: $384.91

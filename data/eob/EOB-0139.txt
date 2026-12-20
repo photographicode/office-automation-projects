@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-142559 | Patient: Casey Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-16
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0150. Dentist charged $98.60; plan allows $72.72; adjustment $25.88; we paid $22.72; you owe $50.00. 
+Line 2: procedure D0120. Dentist charged $59.62; plan allows $48.13; adjustment $11.49; we paid $48.13; you owe $0.00. 
+TOTAL PAID $70.85 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $37.37
+Payment (EFT) received: $70.85

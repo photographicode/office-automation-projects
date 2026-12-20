@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-492037 | Patient: Riley Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-11-26
+Coverage: preventive 100% / basic 80% / major 50%
+D6240  $1,147.06  ALLOWED $700.12  ADJ $446.94  PD $0.00  PT $700.12  CARC 119 annual maximum reached  T29
+D6240  $1,147.06  ALLOWED $700.12  ADJ $446.94  PD $0.00  PT $700.12  CARC 119 annual maximum reached  T29
+TOTAL PAID $0.00 | TOTAL PATIENT $1,400.24 | TOTAL ADJUSTMENT $893.88
+Payment (EFT) received: $0.00

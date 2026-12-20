@@ -1,0 +1,11 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-507798 | Patient: Drew Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-11-06
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D6240 on tooth #12. Dentist charged $1,114.44; plan allows $779.30; adjustment $335.14; we paid $437.58; you owe $341.72. 
+Line 2: procedure D2391 on tooth #7. Dentist charged $217.18; plan allows $132.09; adjustment $85.09; we paid $92.46; you owe $39.63. 
+Line 3: procedure D2391 on tooth #31. Dentist charged $203.98; plan allows $131.17; adjustment $72.81; we paid $91.81; you owe $39.36. 
+Line 4: procedure D7140 on tooth #31. Dentist charged $264.06; plan allows $225.84; adjustment $38.22; we paid $158.08; you owe $67.76. 
+Line 5: procedure D0274. Dentist charged $78.39; plan allows $58.62; adjustment $19.77; we paid $58.62; you owe $0.00. 
+Line 6: procedure D6240 on tooth #12. Dentist charged $1,114.44; plan allows $779.30; adjustment $335.14; we paid $437.58; you owe $341.72. 
+TOTAL PAID $1,276.13 | TOTAL PATIENT $830.19 | TOTAL ADJUSTMENT $886.17
+Payment (EFT) received: $838.55

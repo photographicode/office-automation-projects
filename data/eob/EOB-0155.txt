@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-816126 | Patient: Taylor Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-05-16
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0120. Dentist charged $62.71; plan allows $53.04; adjustment $9.67; we paid $53.04; you owe $0.00. 
+Line 2: procedure D2392 on tooth #14. Dentist charged $299.86; plan allows $218.32; adjustment $81.54; we paid $174.65; you owe $43.67. 
+Line 3: procedure D0150. Dentist charged $96.97; plan allows $81.11; adjustment $15.86; we paid $81.11; you owe $0.00. 
+Line 4: procedure D1206. Dentist charged $40.68; plan allows $35.71; adjustment $4.97; we paid $35.71; you owe $0.00. 
+Line 5: procedure D7140 on tooth #14. Dentist charged $237.24; plan allows $178.09; adjustment $59.15; we paid $142.47; you owe $35.62. 
+TOTAL PAID $486.98 | TOTAL PATIENT $79.29 | TOTAL ADJUSTMENT $171.19
+Payment (EFT) received: $486.98

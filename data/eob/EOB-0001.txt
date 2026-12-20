@@ -1,0 +1,6 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-139317 | Patient: Riley Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-11-02
+Coverage: preventive 100% / basic 80% / major 50%
+D4341  $251.89  ALLOWED $192.23  ADJ $59.66  PD $113.78  PT $78.45    T14
+TOTAL PAID $113.78 | TOTAL PATIENT $78.45 | TOTAL ADJUSTMENT $59.66
+Payment (EFT) received: $103.78

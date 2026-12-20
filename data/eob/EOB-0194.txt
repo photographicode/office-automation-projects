@@ -1,0 +1,6 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-571467 | Patient: Jamie Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-02-04
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D2740 on tooth #15. Dentist charged $1,232.88; plan allows $906.64; adjustment $326.24; we paid $513.98; you owe $392.66. 
+TOTAL PAID $513.98 | TOTAL PATIENT $392.66 | TOTAL ADJUSTMENT $326.24
+Payment (EFT) received: $513.98

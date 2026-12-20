@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-432497 | Patient: Sam Silva | Provider: Maple Street Dental (fictional) | Service date 2026-06-14
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D4341 on tooth #32. Dentist charged $249.74; plan allows $170.06; adjustment $79.68; we paid $84.04; you owe $86.02. 
+Line 2: procedure D2392 on tooth #23. Dentist charged $284.68; plan allows $249.26; adjustment $35.42; we paid $174.48; you owe $74.78. 
+Line 3: procedure D1110. Dentist charged $129.70; plan allows $106.58; adjustment $23.12; we paid $106.58; you owe $0.00. 
+TOTAL PAID $365.10 | TOTAL PATIENT $160.80 | TOTAL ADJUSTMENT $138.22
+Payment (EFT) received: $365.10

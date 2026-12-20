@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-211752 | Patient: Morgan Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-07-14
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D7140 | 30 | $264.00 | $223.30 | $40.70 | $121.31 | $101.99 | 
+D2391 | 15 | $213.05 | $140.12 | $72.93 | $98.08 | $42.04 | 
+TOTAL PAID $219.39 | TOTAL PATIENT $144.03 | TOTAL ADJUSTMENT $113.63
+Payment (EFT) received: $219.39

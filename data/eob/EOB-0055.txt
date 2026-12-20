@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-128209 | Patient: Sam Rivera | Provider: Maple Street Dental (fictional) | Service date 2026-06-07
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2391 | 31 | $224.75 | $158.72 | $66.03 | $111.10 | $47.62 | 
+D7140 | 28 | $257.12 | $204.49 | $52.63 | $143.14 | $61.35 | 
+D1110 | - | $127.68 | $87.61 | $40.07 | $87.61 | $0.00 | 
+D2740 | 3 | $1,280.47 | $970.92 | $309.55 | $485.46 | $485.46 | 
+TOTAL PAID $842.31 | TOTAL PATIENT $594.43 | TOTAL ADJUSTMENT $468.28
+Payment (EFT) received: $827.31

@@ -1,0 +1,6 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-576305 | Patient: Sam Lindqvist | Provider: Lakeside Smiles (fictional) | Service date 2026-04-24
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D1110. Dentist charged $126.30; plan allows $83.25; adjustment $43.05; we paid $83.25; you owe $0.00. 
+TOTAL PAID $83.25 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $43.05
+Payment (EFT) received: $83.25

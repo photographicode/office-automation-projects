@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-760013 | Patient: Jamie Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-15
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 21 | $1,255.91 | $1,032.88 | $223.03 | $516.44 | $516.44 | 
+D4341 | 6 | $284.50 | $175.13 | $109.37 | $122.59 | $52.54 | 
+D1206 | - | $38.39 | $28.55 | $9.84 | $28.55 | $0.00 | 
+TOTAL PAID $667.58 | TOTAL PATIENT $568.98 | TOTAL ADJUSTMENT $342.24
+Payment (EFT) received: $667.58

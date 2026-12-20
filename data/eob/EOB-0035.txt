@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-568029 | Patient: Reese Kowalski | Provider: Lakeside Smiles (fictional) | Service date 2026-09-25
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D2392 on tooth #28. Dentist charged $285.97; plan allows $237.36; adjustment $48.61; we paid $189.88; you owe $47.48. 
+Line 2: procedure D0150. Dentist charged $91.18; plan allows $66.79; adjustment $24.39; we paid $66.79; you owe $0.00. 
+Line 3: procedure D2392 on tooth #28. Dentist charged $285.97; plan allows $237.36; adjustment $48.61; we paid $189.88; you owe $47.48. 
+TOTAL PAID $446.55 | TOTAL PATIENT $94.96 | TOTAL ADJUSTMENT $121.61
+Payment (EFT) received: $256.67

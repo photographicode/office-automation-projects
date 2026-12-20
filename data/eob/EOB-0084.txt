@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-600735 | Patient: Sam Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-02-13
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 15 | $1,061.53 | $925.91 | $135.62 | $437.95 | $487.96 | 
+D6240 | 15 | $1,061.53 | $925.91 | $135.62 | $437.95 | $487.96 | 
+TOTAL PAID $875.90 | TOTAL PATIENT $975.92 | TOTAL ADJUSTMENT $271.24
+Payment (EFT) received: $437.95

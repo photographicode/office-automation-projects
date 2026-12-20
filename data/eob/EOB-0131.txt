@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-587041 | Patient: Jordan Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-03-11
+Coverage: preventive 100% / basic 70% / major 60%
+D2740  $1,369.63  ALLOWED $903.10  ADJ $466.53  PD $0.00  PT $903.10  CARC 119 annual maximum reached  T24
+D0120  $60.82  ALLOWED $51.19  ADJ $9.63  PD $51.19  PT $0.00    T0
+D0274  $80.42  ALLOWED $54.95  ADJ $25.47  PD $0.00  PT $54.95  CARC 119 annual maximum reached  T0
+D0274  $80.14  ALLOWED $48.29  ADJ $31.85  PD $48.29  PT $0.00    T0
+D0274  $73.53  ALLOWED $51.35  ADJ $22.18  PD $51.35  PT $0.00    T0
+TOTAL PAID $150.83 | TOTAL PATIENT $958.05 | TOTAL ADJUSTMENT $555.66
+Payment (EFT) received: $150.83

@@ -1,0 +1,9 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-556807 | Patient: Quinn Lindqvist | Provider: Harbor Family Dentistry (fictional) | Service date 2026-10-05
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D1206. Dentist charged $44.98; plan allows $34.63; adjustment $10.35; we paid $0.00; you owe $34.63. 
+Line 2: procedure D7140 on tooth #23. Dentist charged $250.36; plan allows $170.40; adjustment $79.96; we paid $108.52; you owe $61.88. 
+Line 3: procedure D2392 on tooth #1. Dentist charged $295.46; plan allows $226.53; adjustment $68.93; we paid $158.57; you owe $67.96. 
+Line 4: procedure D7140 on tooth #10. Dentist charged $236.01; plan allows $161.43; adjustment $74.58; we paid $113.00; you owe $48.43. 
+TOTAL PAID $380.09 | TOTAL PATIENT $212.90 | TOTAL ADJUSTMENT $233.82
+Payment (EFT) received: $380.09

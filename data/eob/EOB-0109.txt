@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-239567 | Patient: Morgan Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-07-03
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 31 | $1,113.32 | $710.55 | $402.77 | $396.33 | $314.22 | 
+D1110 | - | $130.93 | $78.77 | $52.16 | $78.77 | $0.00 | 
+TOTAL PAID $475.10 | TOTAL PATIENT $314.22 | TOTAL ADJUSTMENT $454.93
+Payment (EFT) received: $475.10

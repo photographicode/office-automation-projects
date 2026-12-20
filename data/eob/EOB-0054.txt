@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-773189 | Patient: Riley Nguyen | Provider: Maple Street Dental (fictional) | Service date 2026-04-04
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D1110. Dentist charged $129.45; plan allows $82.13; adjustment $47.32; we paid $82.13; you owe $0.00. 
+Line 2: procedure D1206. Dentist charged $43.69; plan allows $29.46; adjustment $14.23; we paid $29.46; you owe $0.00. 
+Line 3: procedure D2392 on tooth #19. Dentist charged $304.40; plan allows $260.82; adjustment $43.58; we paid $182.57; you owe $78.25. 
+TOTAL PAID $294.16 | TOTAL PATIENT $78.25 | TOTAL ADJUSTMENT $105.13
+Payment (EFT) received: $294.16

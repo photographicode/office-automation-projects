@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-590839 | Patient: Avery Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-06
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $105.63 | $82.13 | $23.50 | $32.13 | $50.00 | 
+D4341 | 27 | $284.47 | $235.56 | $48.91 | $164.89 | $70.67 | 
+TOTAL PAID $197.02 | TOTAL PATIENT $120.67 | TOTAL ADJUSTMENT $72.41
+Payment (EFT) received: $197.02

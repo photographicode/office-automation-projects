@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-811885 | Patient: Alex Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-11-18
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D1110 | - | $125.14 | $100.60 | $24.54 | $100.60 | $0.00 | 
+TOTAL PAID $100.60 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $24.54
+Payment (EFT) received: $100.60

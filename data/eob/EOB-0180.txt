@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-774825 | Patient: Reese Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-09
+Coverage: preventive 100% / basic 70% / major 50%
+D7140  $254.61  ALLOWED $162.15  ADJ $92.46  PD $113.50  PT $48.65    T21
+D0150  $94.15  ALLOWED $73.96  ADJ $20.19  PD $73.96  PT $0.00    T0
+D0150  $103.61  ALLOWED $75.94  ADJ $27.67  PD $75.94  PT $0.00    T0
+D4341  $247.56  ALLOWED $193.79  ADJ $53.77  PD $135.65  PT $58.14    T2
+TOTAL PAID $399.05 | TOTAL PATIENT $106.79 | TOTAL ADJUSTMENT $194.09
+Payment (EFT) received: $399.05

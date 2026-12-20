@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-251436 | Patient: Riley Kowalski | Provider: Lakeside Smiles (fictional) | Service date 2026-11-18
+Coverage: preventive 100% / basic 80% / major 50%
+D1110  $125.86  ALLOWED $83.02  ADJ $42.84  PD $0.00  PT $83.02  CARC B5 frequency limit exceeded  T0
+D6240  $1,239.19  ALLOWED $936.10  ADJ $303.09  PD $468.05  PT $468.05    T15
+D0274  $73.12  ALLOWED $55.27  ADJ $17.85  PD $55.27  PT $0.00    T0
+TOTAL PAID $523.32 | TOTAL PATIENT $551.07 | TOTAL ADJUSTMENT $363.78
+Payment (EFT) received: $523.32

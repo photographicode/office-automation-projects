@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-333615 | Patient: Avery Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-04-17
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0274 | - | $76.16 | $65.18 | $10.98 | $65.18 | $0.00 | 
+D1206 | - | $45.82 | $38.56 | $7.26 | $38.56 | $0.00 | 
+D1206 | - | $42.14 | $36.00 | $6.14 | $36.00 | $0.00 | 
+TOTAL PAID $139.74 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $24.38
+Payment (EFT) received: $139.74

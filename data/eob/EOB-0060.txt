@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-794262 | Patient: Morgan Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-21
+Coverage: preventive 100% / basic 80% / major 60%
+D7140  $224.33  ALLOWED $171.91  ADJ $52.42  PD $137.52  PT $34.39    T3
+D2391  $223.92  ALLOWED $167.06  ADJ $56.86  PD $133.64  PT $33.42    T29
+TOTAL PAID $271.16 | TOTAL PATIENT $67.81 | TOTAL ADJUSTMENT $109.28
+Payment (EFT) received: $271.16

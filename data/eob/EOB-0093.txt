@@ -1,0 +1,6 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-381449 | Patient: Jordan Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-01-10
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D1206. Dentist charged $40.78; plan allows $26.37; adjustment $14.41; we paid $0.00; you owe $26.37. CARC N130 not a covered service
+TOTAL PAID $15.00 | TOTAL PATIENT $26.37 | TOTAL ADJUSTMENT $14.41
+Payment (EFT) received: $0.00

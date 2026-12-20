@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-590626 | Patient: Riley Rivera | Provider: Maple Street Dental (fictional) | Service date 2026-04-22
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2740 | 21 | $1,281.95 | $1,041.21 | $240.74 | $624.72 | $416.49 | 
+D2391 | 11 | $210.29 | $133.48 | $76.81 | $93.43 | $40.05 | 
+D7140 | 1 | $229.46 | $146.87 | $82.59 | $102.80 | $44.07 | 
+TOTAL PAID $820.95 | TOTAL PATIENT $500.61 | TOTAL ADJUSTMENT $400.14
+Payment (EFT) received: $820.95

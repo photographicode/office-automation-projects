@@ -1,0 +1,10 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-887765 | Patient: Casey Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-24
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D1206 | - | $40.66 | $34.95 | $5.71 | $0.00 | $34.95 | 
+D1206 | - | $38.73 | $30.00 | $8.73 | $14.95 | $15.05 | 
+D1206 | - | $39.05 | $32.92 | $6.13 | $32.92 | $0.00 | 
+D4341 | 4 | $272.57 | $177.92 | $94.65 | $142.33 | $35.59 | 
+TOTAL PAID $190.20 | TOTAL PATIENT $85.59 | TOTAL ADJUSTMENT $115.22
+Payment (EFT) received: $160.20

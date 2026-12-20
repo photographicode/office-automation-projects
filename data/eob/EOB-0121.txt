@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-511633 | Patient: Sam Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-01-11
+Coverage: preventive 100% / basic 80% / major 60%
+D7140  $241.58  ALLOWED $204.00  ADJ $37.58  PD $163.20  PT $40.80    T3
+D0150  $93.71  ALLOWED $77.69  ADJ $16.02  PD $77.69  PT $0.00    T0
+TOTAL PAID $240.89 | TOTAL PATIENT $40.80 | TOTAL ADJUSTMENT $53.60
+Payment (EFT) received: $240.89

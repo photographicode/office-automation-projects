@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-791288 | Patient: Sam Patel | Provider: Maple Street Dental (fictional) | Service date 2026-07-22
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D7140 | 16 | $218.62 | $175.35 | $43.27 | $100.28 | $75.07 | 
+D6240 | 6 | $1,111.40 | $816.07 | $295.33 | $489.64 | $326.43 | 
+TOTAL PAID $589.92 | TOTAL PATIENT $401.50 | TOTAL ADJUSTMENT $338.60
+Payment (EFT) received: $589.92

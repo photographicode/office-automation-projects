@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-697491 | Patient: Jordan Silva | Provider: Maple Street Dental (fictional) | Service date 2026-10-07
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $104.50 | $67.19 | $37.31 | $17.19 | $50.00 | 
+D0120 | - | $56.91 | $44.09 | $12.82 | $44.09 | $0.00 | 
+TOTAL PAID $61.28 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $50.13
+Payment (EFT) received: $61.28

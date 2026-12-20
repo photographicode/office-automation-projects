@@ -1,0 +1,11 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-447810 | Patient: Jordan Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-11-02
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0274 | - | $79.40 | $48.84 | $30.56 | $0.00 | $48.84 | CARC N130 not a covered service
+D0274 | - | $72.31 | $57.75 | $14.56 | $7.75 | $50.00 | 
+D7140 | 6 | $259.81 | $220.16 | $39.65 | $154.11 | $66.05 | 
+D0274 | - | $71.10 | $46.35 | $24.75 | $46.35 | $0.00 | 
+D7140 | 24 | $219.96 | $172.89 | $47.07 | $121.02 | $51.87 | 
+TOTAL PAID $329.23 | TOTAL PATIENT $216.76 | TOTAL ADJUSTMENT $156.59
+Payment (EFT) received: $329.23

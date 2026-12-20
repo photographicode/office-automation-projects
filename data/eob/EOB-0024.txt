@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-204353 | Patient: Drew Kowalski | Provider: Lakeside Smiles (fictional) | Service date 2026-02-20
+Coverage: preventive 100% / basic 80% / major 50%
+D2391  $210.16  ALLOWED $169.83  ADJ $40.33  PD $135.86  PT $33.97    T9
+D0120  $57.55  ALLOWED $42.35  ADJ $15.20  PD $42.35  PT $0.00    T0
+TOTAL PAID $178.21 | TOTAL PATIENT $33.97 | TOTAL ADJUSTMENT $55.53
+Payment (EFT) received: $178.21

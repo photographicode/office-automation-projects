@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-233455 | Patient: Jordan Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-09-03
+Coverage: preventive 100% / basic 70% / major 50%
+D2391  $217.97  ALLOWED $134.56  ADJ $83.41  PD $94.19  PT $40.37    T29
+D2391  $230.38  ALLOWED $145.27  ADJ $85.11  PD $101.68  PT $43.59    T10
+D2392  $284.87  ALLOWED $199.03  ADJ $85.84  PD $139.32  PT $59.71    T18
+D4341  $251.94  ALLOWED $211.56  ADJ $40.38  PD $148.09  PT $63.47    T31
+D1206  $44.27  ALLOWED $35.34  ADJ $8.93  PD $35.34  PT $0.00    T0
+TOTAL PAID $518.62 | TOTAL PATIENT $207.14 | TOTAL ADJUSTMENT $303.67
+Payment (EFT) received: $518.62

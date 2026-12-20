@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-299868 | Patient: Sam Nguyen | Provider: Lakeside Smiles (fictional) | Service date 2026-10-19
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0274 | - | $76.16 | $56.68 | $19.48 | $6.68 | $50.00 | 
+D6240 | 26 | $1,207.75 | $879.07 | $328.68 | $527.44 | $351.63 | 
+D2392 | 4 | $288.34 | $181.36 | $106.98 | $126.95 | $54.41 | 
+TOTAL PAID $676.07 | TOTAL PATIENT $456.04 | TOTAL ADJUSTMENT $455.14
+Payment (EFT) received: $661.07

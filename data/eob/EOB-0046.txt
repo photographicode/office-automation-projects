@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-869109 | Patient: Reese Tanaka | Provider: Maple Street Dental (fictional) | Service date 2026-07-12
+Coverage: preventive 100% / basic 70% / major 50%
+D7140  $241.69  ALLOWED $189.48  ADJ $52.21  PD $0.00  PT $189.48  CARC 119 annual maximum reached  T6
+TOTAL PAID $0.00 | TOTAL PATIENT $189.48 | TOTAL ADJUSTMENT $52.21
+Payment (EFT) received: $0.00

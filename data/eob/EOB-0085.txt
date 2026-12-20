@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-433517 | Patient: Jamie Nguyen | Provider: Lakeside Smiles (fictional) | Service date 2026-08-28
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D1206 | - | $41.34 | $27.66 | $13.68 | $0.00 | $27.66 | CARC N130 not a covered service
+D1206 | - | $40.67 | $26.31 | $14.36 | $26.31 | $0.00 | 
+TOTAL PAID $26.31 | TOTAL PATIENT $27.66 | TOTAL ADJUSTMENT $28.04
+Payment (EFT) received: $26.31

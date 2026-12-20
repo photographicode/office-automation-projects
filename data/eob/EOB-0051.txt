@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-797798 | Patient: Taylor Patel | Provider: Maple Street Dental (fictional) | Service date 2026-03-05
+Coverage: preventive 100% / basic 70% / major 60%
+D1110  $130.97  ALLOWED $95.11  ADJ $35.86  PD $0.00  PT $95.11  CARC 119 annual maximum reached  T0
+TOTAL PAID $0.00 | TOTAL PATIENT $95.11 | TOTAL ADJUSTMENT $35.86
+Payment (EFT) received: $0.00

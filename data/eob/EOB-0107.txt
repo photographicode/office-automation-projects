@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-883875 | Patient: Riley Patel | Provider: Harbor Family Dentistry (fictional) | Service date 2026-01-04
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0120. Dentist charged $61.87; plan allows $47.25; adjustment $14.62; we paid $0.00; you owe $47.25. 
+Line 2: procedure D1110. Dentist charged $130.34; plan allows $79.55; adjustment $50.79; we paid $76.80; you owe $2.75. 
+Line 3: procedure D2391 on tooth #26. Dentist charged $230.98; plan allows $144.15; adjustment $86.83; we paid $115.32; you owe $28.83. 
+TOTAL PAID $192.12 | TOTAL PATIENT $78.83 | TOTAL ADJUSTMENT $152.24
+Payment (EFT) received: $192.12

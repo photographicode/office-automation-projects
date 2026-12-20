@@ -1,0 +1,7 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-846755 | Patient: Avery Tanaka | Provider: Lakeside Smiles (fictional) | Service date 2026-05-06
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D6240 on tooth #22. Dentist charged $1,208.31; plan allows $764.85; adjustment $443.46; we paid $458.91; you owe $305.94. 
+Line 2: procedure D2392 on tooth #12. Dentist charged $287.98; plan allows $237.75; adjustment $50.23; we paid $166.42; you owe $71.33. 
+TOTAL PAID $625.33 | TOTAL PATIENT $377.27 | TOTAL ADJUSTMENT $493.69
+Payment (EFT) received: $625.33

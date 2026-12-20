@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-757032 | Patient: Reese Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-07-22
+Coverage: preventive 100% / basic 70% / major 50%
+D7140  $224.67  ALLOWED $166.45  ADJ $58.22  PD $116.51  PT $49.94    T8
+TOTAL PAID $116.51 | TOTAL PATIENT $49.94 | TOTAL ADJUSTMENT $58.22
+Payment (EFT) received: $116.51

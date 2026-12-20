@@ -1,0 +1,10 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-914225 | Patient: Sam Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-11-04
+Coverage: preventive 100% / basic 70% / major 50%
+D0274  $72.57  ALLOWED $61.25  ADJ $11.32  PD $61.25  PT $5.00    T0
+D1110  $114.67  ALLOWED $75.63  ADJ $39.04  PD $75.63  PT $0.00    T0
+D2740  $1,218.23  ALLOWED $916.61  ADJ $301.62  PD $458.30  PT $458.31    T4
+D2391  $237.20  ALLOWED $186.31  ADJ $50.89  PD $130.41  PT $55.90    T27
+D4341  $253.79  ALLOWED $163.06  ADJ $90.73  PD $114.14  PT $48.92    T29
+TOTAL PAID $839.73 | TOTAL PATIENT $568.13 | TOTAL ADJUSTMENT $493.60
+Payment (EFT) received: $839.73

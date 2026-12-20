@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-789978 | Patient: Drew Silva | Provider: Maple Street Dental (fictional) | Service date 2026-05-04
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0120 | - | $54.33 | $46.61 | $7.72 | $0.00 | $46.61 | 
+TOTAL PAID $0.00 | TOTAL PATIENT $46.61 | TOTAL ADJUSTMENT $7.72
+Payment (EFT) received: $-10.00

@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-143095 | Patient: Drew Rivera | Provider: Maple Street Dental (fictional) | Service date 2026-10-28
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D7140 on tooth #11. Dentist charged $226.91; plan allows $150.00; adjustment $76.91; we paid $70.00; you owe $80.00. 
+Line 2: procedure D2392 on tooth #13. Dentist charged $286.11; plan allows $183.63; adjustment $102.48; we paid $128.54; you owe $55.09. 
+TOTAL PAID $198.54 | TOTAL PATIENT $135.09 | TOTAL ADJUSTMENT $179.39
+Payment (EFT) received: $198.54

@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-950389 | Patient: Sam Lindqvist | Provider: Harbor Family Dentistry (fictional) | Service date 2026-02-20
+Coverage: preventive 100% / basic 80% / major 50%
+D1110  $117.15  ALLOWED $99.34  ADJ $17.81  PD $99.34  PT $0.00    T0
+TOTAL PAID $99.34 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $17.81
+Payment (EFT) received: $99.34

@@ -1,0 +1,10 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-306266 | Patient: Quinn Rivera | Provider: Maple Street Dental (fictional) | Service date 2026-10-03
+Coverage: preventive 100% / basic 80% / major 50%
+D0274  $70.75  ALLOWED $49.45  ADJ $21.30  PD $49.45  PT $5.00    T0
+D2392  $306.38  ALLOWED $262.91  ADJ $43.47  PD $210.32  PT $52.59    T21
+D0274  $70.36  ALLOWED $47.28  ADJ $23.08  PD $0.00  PT $47.28  CARC 119 annual maximum reached  T0
+D6240  $1,103.97  ALLOWED $880.11  ADJ $223.86  PD $440.05  PT $440.06    T26
+D7140  $227.71  ALLOWED $175.06  ADJ $52.65  PD $140.04  PT $35.02    T7
+TOTAL PAID $839.86 | TOTAL PATIENT $579.95 | TOTAL ADJUSTMENT $364.36
+Payment (EFT) received: $839.86

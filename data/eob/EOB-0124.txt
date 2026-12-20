@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-715296 | Patient: Reese Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-06-22
+Coverage: preventive 100% / basic 80% / major 60%
+D7140  $241.67  ALLOWED $205.51  ADJ $36.16  PD $164.40  PT $41.11    T23
+D0274  $68.39  ALLOWED $41.17  ADJ $27.22  PD $41.17  PT $0.00    T0
+D7140  $237.12  ALLOWED $168.56  ADJ $68.56  PD $134.84  PT $33.72    T11
+D7140  $241.67  ALLOWED $205.51  ADJ $36.16  PD $164.40  PT $41.11    T23
+TOTAL PAID $504.81 | TOTAL PATIENT $115.94 | TOTAL ADJUSTMENT $168.10
+Payment (EFT) received: $340.41

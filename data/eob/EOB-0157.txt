@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-107413 | Patient: Casey Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-11-23
+Coverage: preventive 100% / basic 80% / major 60%
+D4341  $289.05  ALLOWED $178.26  ADJ $110.79  PD $102.60  PT $75.66    T32
+D2391  $228.54  ALLOWED $138.27  ADJ $90.27  PD $110.61  PT $27.66    T8
+D4341  $266.61  ALLOWED $183.19  ADJ $83.42  PD $146.55  PT $36.64    T10
+D2740  $1,319.95  ALLOWED $804.94  ADJ $515.01  PD $482.96  PT $321.98    T9
+TOTAL PAID $842.72 | TOTAL PATIENT $461.94 | TOTAL ADJUSTMENT $799.49
+Payment (EFT) received: $842.72

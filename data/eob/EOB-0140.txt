@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-576344 | Patient: Morgan Kowalski | Provider: Lakeside Smiles (fictional) | Service date 2026-02-19
+Coverage: preventive 100% / basic 70% / major 50%
+D0150  $99.69  ALLOWED $83.48  ADJ $16.21  PD $83.48  PT $0.00    T0
+TOTAL PAID $123.48 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $16.21
+Payment (EFT) received: $83.48

@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-225741 | Patient: Jordan Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-01-11
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0274 | - | $71.79 | $43.62 | $28.17 | $0.00 | $43.62 | CARC B5 frequency limit exceeded
+D7140 | 26 | $240.89 | $201.56 | $39.33 | $121.24 | $80.32 | 
+TOTAL PAID $121.24 | TOTAL PATIENT $123.94 | TOTAL ADJUSTMENT $67.50
+Payment (EFT) received: $121.24

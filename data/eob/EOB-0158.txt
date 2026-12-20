@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-439950 | Patient: Avery Moreau | Provider: Maple Street Dental (fictional) | Service date 2026-10-21
+Coverage: preventive 100% / basic 70% / major 60%
+D6240  $1,212.73  ALLOWED $826.50  ADJ $386.23  PD $495.90  PT $330.60    T27
+D4341  $297.86  ALLOWED $232.82  ADJ $65.04  PD $162.97  PT $69.85    T25
+D7140  $262.79  ALLOWED $209.89  ADJ $52.90  PD $146.92  PT $62.97    T18
+TOTAL PAID $805.79 | TOTAL PATIENT $463.42 | TOTAL ADJUSTMENT $504.17
+Payment (EFT) received: $795.79

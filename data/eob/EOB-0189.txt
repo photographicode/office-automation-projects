@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-125104 | Patient: Sam Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-01-27
+Coverage: preventive 100% / basic 80% / major 50%
+D0150  $103.47  ALLOWED $62.19  ADJ $41.28  PD $62.19  PT $5.00    T0
+D1206  $45.20  ALLOWED $37.05  ADJ $8.15  PD $37.05  PT $0.00    T0
+TOTAL PAID $99.24 | TOTAL PATIENT $5.00 | TOTAL ADJUSTMENT $49.43
+Payment (EFT) received: $99.24

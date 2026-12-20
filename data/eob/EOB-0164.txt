@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-943233 | Patient: Avery Moreau | Provider: Maple Street Dental (fictional) | Service date 2026-06-17
+Coverage: preventive 100% / basic 70% / major 60%
+D1110  $119.22  ALLOWED $98.01  ADJ $21.21  PD $48.01  PT $50.00    T0
+D2740  $1,268.89  ALLOWED $772.16  ADJ $496.73  PD $463.29  PT $308.87    T2
+D4341  $260.93  ALLOWED $183.91  ADJ $77.02  PD $128.73  PT $55.18    T18
+D0150  $101.36  ALLOWED $72.17  ADJ $29.19  PD $72.17  PT $0.00    T0
+D2740  $1,238.16  ALLOWED $974.03  ADJ $264.13  PD $584.41  PT $389.62    T4
+TOTAL PAID $1,296.61 | TOTAL PATIENT $803.67 | TOTAL ADJUSTMENT $888.28
+Payment (EFT) received: $1,296.61

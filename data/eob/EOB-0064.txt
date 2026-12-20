@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-511558 | Patient: Jordan Silva | Provider: Lakeside Smiles (fictional) | Service date 2026-04-17
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0150 | - | $106.34 | $77.40 | $28.94 | $77.40 | $0.00 | 
+D7140 | 22 | $242.06 | $188.56 | $53.50 | $150.84 | $37.72 | 
+D2392 | 12 | $307.55 | $223.87 | $83.68 | $179.09 | $44.78 | 
+TOTAL PAID $407.33 | TOTAL PATIENT $82.50 | TOTAL ADJUSTMENT $166.12
+Payment (EFT) received: $407.33

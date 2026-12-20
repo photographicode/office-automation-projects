@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-129135 | Patient: Alex Patel | Provider: Maple Street Dental (fictional) | Service date 2026-08-28
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2391 | 3 | $240.06 | $210.69 | $29.37 | $147.48 | $63.21 | 
+D1206 | - | $45.52 | $28.06 | $17.46 | $28.06 | $0.00 | 
+TOTAL PAID $175.54 | TOTAL PATIENT $63.21 | TOTAL ADJUSTMENT $46.83
+Payment (EFT) received: $175.54

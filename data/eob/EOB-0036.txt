@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-764776 | Patient: Jordan Rivera | Provider: Maple Street Dental (fictional) | Service date 2026-07-02
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D0150. Dentist charged $105.51; plan allows $65.13; adjustment $40.38; we paid $65.13; you owe $0.00. 
+Line 2: procedure D0150. Dentist charged $107.32; plan allows $74.58; adjustment $32.74; we paid $74.58; you owe $0.00. 
+Line 3: procedure D2740 on tooth #18. Dentist charged $1,150.46; plan allows $930.72; adjustment $219.74; we paid $558.43; you owe $372.29. 
+Line 4: procedure D1206. Dentist charged $38.03; plan allows $30.86; adjustment $7.17; we paid $30.86; you owe $0.00. 
+TOTAL PAID $729.00 | TOTAL PATIENT $372.29 | TOTAL ADJUSTMENT $300.03
+Payment (EFT) received: $729.00

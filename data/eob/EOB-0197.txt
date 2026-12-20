@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-958690 | Patient: Morgan Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-03-24
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D6240 on tooth #15. Dentist charged $1,086.25; plan allows $779.01; adjustment $307.24; we paid $437.40; you owe $341.61. 
+Line 2: procedure D2740 on tooth #3. Dentist charged $1,222.51; plan allows $1,003.05; adjustment $219.46; we paid $601.83; you owe $401.22. 
+Line 3: procedure D0120. Dentist charged $62.72; plan allows $43.37; adjustment $19.35; we paid $43.37; you owe $0.00. 
+TOTAL PAID $1,082.60 | TOTAL PATIENT $742.83 | TOTAL ADJUSTMENT $546.05
+Payment (EFT) received: $1,082.60

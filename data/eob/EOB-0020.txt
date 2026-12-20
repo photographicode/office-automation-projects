@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-787884 | Patient: Casey Nguyen | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-01
+Coverage: preventive 100% / basic 70% / major 50%
+D2391  $239.89  ALLOWED $209.26  ADJ $30.63  PD $111.48  PT $102.78    T16
+D0120  $62.87  ALLOWED $43.17  ADJ $19.70  PD $43.17  PT $0.00    T0
+D0120  $55.93  ALLOWED $34.87  ADJ $21.06  PD $34.87  PT $0.00    T0
+TOTAL PAID $189.52 | TOTAL PATIENT $102.78 | TOTAL ADJUSTMENT $71.39
+Payment (EFT) received: $189.52

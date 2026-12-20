@@ -1,0 +1,11 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-786282 | Patient: Alex Haddad | Provider: Maple Street Dental (fictional) | Service date 2026-07-23
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2740 | 15 | $1,319.78 | $947.50 | $372.28 | $473.75 | $473.75 | 
+D6240 | 17 | $1,084.93 | $688.69 | $396.24 | $344.34 | $344.35 | 
+D6240 | 26 | $1,199.14 | $1,019.90 | $179.24 | $509.95 | $509.95 | 
+D6240 | 2 | $1,079.42 | $904.38 | $175.04 | $452.19 | $452.19 | 
+D2740 | 12 | $1,346.04 | $1,002.94 | $343.10 | $501.47 | $501.47 | 
+TOTAL PAID $2,281.70 | TOTAL PATIENT $2,281.71 | TOTAL ADJUSTMENT $1,465.90
+Payment (EFT) received: $2,281.70

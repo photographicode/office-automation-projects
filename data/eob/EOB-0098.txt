@@ -1,0 +1,12 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-637493 | Patient: Reese Moreau | Provider: Lakeside Smiles (fictional) | Service date 2026-06-02
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 15 | $1,122.24 | $971.19 | $151.05 | $552.71 | $418.48 | 
+D0150 | - | $98.03 | $72.56 | $25.47 | $72.56 | $0.00 | 
+D2740 | 26 | $1,177.01 | $768.23 | $408.78 | $460.93 | $307.30 | 
+D7140 | 6 | $253.79 | $216.16 | $37.63 | $172.92 | $43.24 | 
+D0274 | - | $71.57 | $50.28 | $21.29 | $0.00 | $50.28 | CARC B5 frequency limit exceeded
+D6240 | 15 | $1,122.24 | $971.19 | $151.05 | $552.71 | $418.48 | 
+TOTAL PAID $1,811.83 | TOTAL PATIENT $1,237.78 | TOTAL ADJUSTMENT $795.27
+Payment (EFT) received: $1,259.12

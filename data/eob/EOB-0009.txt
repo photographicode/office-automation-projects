@@ -1,0 +1,9 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-602764 | Patient: Morgan Nguyen | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-17
+Coverage: preventive 100% / basic 70% / major 60%
+D2391  $230.20  ALLOWED $201.90  ADJ $28.30  PD $141.33  PT $60.57    T31
+D1206  $39.54  ALLOWED $30.42  ADJ $9.12  PD $30.42  PT $0.00    T0
+D2391  $239.61  ALLOWED $168.22  ADJ $71.39  PD $117.75  PT $50.47    T15
+D7140  $227.54  ALLOWED $149.54  ADJ $78.00  PD $104.67  PT $44.87    T1
+TOTAL PAID $394.17 | TOTAL PATIENT $155.91 | TOTAL ADJUSTMENT $186.81
+Payment (EFT) received: $394.17

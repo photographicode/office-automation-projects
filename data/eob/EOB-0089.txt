@@ -1,0 +1,11 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-851931 | Patient: Jordan Kowalski | Provider: Lakeside Smiles (fictional) | Service date 2026-09-26
+Coverage: preventive 100% / basic 80% / major 60%
+D0274  $66.78  ALLOWED $58.15  ADJ $8.63  PD $58.15  PT $0.00    T0
+D0274  $68.85  ALLOWED $47.32  ADJ $21.53  PD $47.32  PT $0.00    T0
+D0120  $52.46  ALLOWED $45.08  ADJ $7.38  PD $45.08  PT $0.00    T0
+D1206  $38.14  ALLOWED $29.28  ADJ $8.86  PD $29.28  PT $0.00    T0
+D4341  $259.39  ALLOWED $187.89  ADJ $71.50  PD $150.31  PT $37.58    T7
+D0274  $66.78  ALLOWED $58.15  ADJ $8.63  PD $58.15  PT $0.00    T0
+TOTAL PAID $388.29 | TOTAL PATIENT $37.58 | TOTAL ADJUSTMENT $126.53
+Payment (EFT) received: $330.14

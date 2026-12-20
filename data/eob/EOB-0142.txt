@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-309994 | Patient: Reese Tanaka | Provider: Lakeside Smiles (fictional) | Service date 2026-05-07
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D0120. Dentist charged $54.53; plan allows $42.67; adjustment $11.86; we paid $0.00; you owe $42.67. 
+Line 2: procedure D6240 on tooth #22. Dentist charged $1,152.57; plan allows $879.93; adjustment $272.64; we paid $523.56; you owe $356.37. 
+TOTAL PAID $523.56 | TOTAL PATIENT $399.04 | TOTAL ADJUSTMENT $284.50
+Payment (EFT) received: $523.56

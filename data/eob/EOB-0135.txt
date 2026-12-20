@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-175492 | Patient: Avery Lindqvist | Provider: Harbor Family Dentistry (fictional) | Service date 2026-11-21
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D4341 on tooth #31. Dentist charged $281.73; plan allows $204.96; adjustment $76.77; we paid $108.47; you owe $96.49. 
+Line 2: procedure D6240 on tooth #25. Dentist charged $1,232.76; plan allows $915.73; adjustment $317.03; we paid $549.43; you owe $366.30. 
+Line 3: procedure D1110. Dentist charged $133.79; plan allows $109.91; adjustment $23.88; we paid $109.91; you owe $0.00. 
+Line 4: procedure D2391 on tooth #21. Dentist charged $229.41; plan allows $162.92; adjustment $66.49; we paid $114.04; you owe $48.88. 
+TOTAL PAID $881.85 | TOTAL PATIENT $511.67 | TOTAL ADJUSTMENT $484.17
+Payment (EFT) received: $881.85

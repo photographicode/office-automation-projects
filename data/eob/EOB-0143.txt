@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-151341 | Patient: Jamie Okafor | Provider: Lakeside Smiles (fictional) | Service date 2026-10-27
+Coverage: preventive 100% / basic 70% / major 50%
+D0120  $55.25  ALLOWED $45.46  ADJ $9.79  PD $0.00  PT $70.46    T0
+D1110  $133.25  ALLOWED $102.04  ADJ $31.21  PD $97.50  PT $4.54    T0
+D7140  $227.87  ALLOWED $149.68  ADJ $78.19  PD $104.77  PT $44.91    T8
+TOTAL PAID $202.27 | TOTAL PATIENT $119.91 | TOTAL ADJUSTMENT $119.19
+Payment (EFT) received: $202.27

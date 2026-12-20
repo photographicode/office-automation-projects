@@ -1,0 +1,10 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-730338 | Patient: Quinn Haddad | Provider: Harbor Family Dentistry (fictional) | Service date 2026-06-12
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D7140 on tooth #8. Dentist charged $240.11; plan allows $155.25; adjustment $84.86; we paid $108.67; you owe $46.58. 
+Line 2: procedure D2391 on tooth #31. Dentist charged $239.56; plan allows $154.73; adjustment $84.83; we paid $108.31; you owe $46.42. 
+Line 3: procedure D2392 on tooth #22. Dentist charged $309.57; plan allows $224.98; adjustment $84.59; we paid $157.48; you owe $67.50. 
+Line 4: procedure D1206. Dentist charged $40.23; plan allows $31.14; adjustment $9.09; we paid $31.14; you owe $0.00. 
+Line 5: procedure D2740 on tooth #10. Dentist charged $1,219.68; plan allows $938.70; adjustment $280.98; we paid $563.22; you owe $375.48. 
+TOTAL PAID $968.82 | TOTAL PATIENT $535.98 | TOTAL ADJUSTMENT $544.35
+Payment (EFT) received: $968.82

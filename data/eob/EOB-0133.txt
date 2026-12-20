@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-480224 | Patient: Morgan Rivera | Provider: Lakeside Smiles (fictional) | Service date 2026-08-03
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D1110. Dentist charged $134.47; plan allows $117.28; adjustment $17.19; we paid $67.28; you owe $50.00. 
+Line 2: procedure D0150. Dentist charged $95.43; plan allows $61.99; adjustment $33.44; we paid $61.99; you owe $0.00. 
+Line 3: procedure D0150. Dentist charged $108.61; plan allows $71.14; adjustment $37.47; we paid $0.00; you owe $71.14. CARC N130 not a covered service
+TOTAL PAID $129.27 | TOTAL PATIENT $121.14 | TOTAL ADJUSTMENT $88.10
+Payment (EFT) received: $129.27

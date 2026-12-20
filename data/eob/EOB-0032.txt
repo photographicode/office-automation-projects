@@ -1,0 +1,11 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-540418 | Patient: Taylor Moreau | Provider: Harbor Family Dentistry (fictional) | Service date 2026-02-10
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2740 | 1 | $1,186.00 | $798.23 | $387.77 | $399.11 | $399.12 | 
+D0120 | - | $58.16 | $51.12 | $7.04 | $51.12 | $0.00 | 
+D2391 | 16 | $226.57 | $192.00 | $34.57 | $153.60 | $38.40 | 
+D4341 | 20 | $259.84 | $225.79 | $34.05 | $180.63 | $45.16 | 
+D0120 | - | $52.48 | $38.81 | $13.67 | $38.81 | $0.00 | 
+TOTAL PAID $863.27 | TOTAL PATIENT $482.68 | TOTAL ADJUSTMENT $477.10
+Payment (EFT) received: $823.27

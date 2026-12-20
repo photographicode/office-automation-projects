@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-702449 | Patient: Sam Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-07-17
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2391 | 6 | $219.19 | $134.46 | $84.73 | $94.12 | $40.34 | 
+TOTAL PAID $94.12 | TOTAL PATIENT $40.34 | TOTAL ADJUSTMENT $84.73
+Payment (EFT) received: $94.12

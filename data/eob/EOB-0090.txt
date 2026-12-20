@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-827574 | Patient: Quinn Tanaka | Provider: Harbor Family Dentistry (fictional) | Service date 2026-02-13
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D4341 | 30 | $277.77 | $233.63 | $44.14 | $186.90 | $46.73 | 
+D2392 | 25 | $275.20 | $228.76 | $46.44 | $183.00 | $45.76 | 
+TOTAL PAID $369.90 | TOTAL PATIENT $92.49 | TOTAL ADJUSTMENT $90.58
+Payment (EFT) received: $369.90

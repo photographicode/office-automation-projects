@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-271176 | Patient: Quinn Lindqvist | Provider: Maple Street Dental (fictional) | Service date 2026-04-11
+Coverage: preventive 100% / basic 80% / major 60%
+Line 1: procedure D6240 on tooth #9. Dentist charged $1,075.73; plan allows $943.46; adjustment $132.27; we paid $566.07; you owe $377.39. 
+Line 2: procedure D0120. Dentist charged $53.02; plan allows $42.81; adjustment $10.21; we paid $42.81; you owe $0.00. 
+TOTAL PAID $608.88 | TOTAL PATIENT $377.39 | TOTAL ADJUSTMENT $142.48
+Payment (EFT) received: $578.88

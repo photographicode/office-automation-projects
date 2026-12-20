@@ -1,0 +1,8 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-303353 | Patient: Casey Nguyen | Provider: Lakeside Smiles (fictional) | Service date 2026-11-13
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0120 | - | $61.01 | $49.23 | $11.78 | $0.00 | $49.23 | 
+D1110 | - | $125.89 | $82.59 | $43.30 | $81.82 | $0.77 | 
+TOTAL PAID $96.82 | TOTAL PATIENT $50.00 | TOTAL ADJUSTMENT $55.08
+Payment (EFT) received: $81.82

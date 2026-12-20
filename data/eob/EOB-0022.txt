@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-756646 | Patient: Riley Kowalski | Provider: Maple Street Dental (fictional) | Service date 2026-11-19
+Coverage: preventive 100% / basic 80% / major 50%
+Line 1: procedure D0150. Dentist charged $90.84; plan allows $57.88; adjustment $32.96; we paid $57.88; you owe $0.00. 
+Line 2: procedure D0150. Dentist charged $97.40; plan allows $70.75; adjustment $26.65; we paid $0.00; you owe $70.75. CARC 119 annual maximum reached
+TOTAL PAID $57.88 | TOTAL PATIENT $70.75 | TOTAL ADJUSTMENT $59.61
+Payment (EFT) received: $57.88

@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-960859 | Patient: Taylor Patel | Provider: Lakeside Smiles (fictional) | Service date 2026-11-03
+Coverage: preventive 100% / basic 70% / major 50%
+D0150  $99.79  ALLOWED $83.67  ADJ $16.12  PD $33.67  PT $50.00    T0
+D2740  $1,243.81  ALLOWED $820.79  ADJ $423.02  PD $410.39  PT $410.40    T9
+D0274  $69.61  ALLOWED $58.32  ADJ $11.29  PD $58.32  PT $0.00    T0
+D0150  $107.31  ALLOWED $91.39  ADJ $15.92  PD $91.39  PT $0.00    T0
+TOTAL PAID $593.77 | TOTAL PATIENT $460.40 | TOTAL ADJUSTMENT $466.35
+Payment (EFT) received: $593.77

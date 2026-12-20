@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-403655 | Patient: Avery Kowalski | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-25
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D4341 | 2 | $257.36 | $224.90 | $32.46 | $139.92 | $84.98 | 
+TOTAL PAID $139.92 | TOTAL PATIENT $84.98 | TOTAL ADJUSTMENT $32.46
+Payment (EFT) received: $139.92

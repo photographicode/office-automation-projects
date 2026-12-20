@@ -1,0 +1,6 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-601140 | Patient: Alex Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-09-10
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D1206. Dentist charged $43.00; plan allows $37.76; adjustment $5.24; we paid $37.76; you owe $0.00. 
+TOTAL PAID $37.76 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $5.24
+Payment (EFT) received: $37.76

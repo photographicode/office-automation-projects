@@ -1,0 +1,9 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-294268 | Patient: Drew Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-06-18
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D2740 on tooth #17. Dentist charged $1,167.11; plan allows $1,002.66; adjustment $164.45; we paid $601.59; you owe $401.07. 
+Line 2: procedure D2391 on tooth #29. Dentist charged $207.61; plan allows $150.53; adjustment $57.08; we paid $105.37; you owe $45.16. 
+Line 3: procedure D0150. Dentist charged $105.28; plan allows $77.55; adjustment $27.73; we paid $0.00; you owe $77.55. CARC B5 frequency limit exceeded
+Line 4: procedure D2740 on tooth #17. Dentist charged $1,167.11; plan allows $1,002.66; adjustment $164.45; we paid $601.59; you owe $401.07. 
+TOTAL PAID $1,308.55 | TOTAL PATIENT $924.85 | TOTAL ADJUSTMENT $413.71
+Payment (EFT) received: $706.96

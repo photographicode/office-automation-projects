@@ -1,0 +1,7 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-753756 | Patient: Avery Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-11-02
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0120 | - | $61.77 | $47.80 | $13.97 | $0.00 | $47.80 | 
+TOTAL PAID $0.00 | TOTAL PATIENT $47.80 | TOTAL ADJUSTMENT $13.97
+Payment (EFT) received: $0.00

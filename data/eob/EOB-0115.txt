@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-486545 | Patient: Drew Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-09-21
+Coverage: preventive 100% / basic 80% / major 60%
+D2392  $319.86  ALLOWED $247.43  ADJ $72.43  PD $157.94  PT $89.49    T4
+D6240  $1,117.93  ALLOWED $876.86  ADJ $241.07  PD $526.11  PT $350.75    T27
+TOTAL PAID $684.05 | TOTAL PATIENT $440.24 | TOTAL ADJUSTMENT $313.50
+Payment (EFT) received: $684.05

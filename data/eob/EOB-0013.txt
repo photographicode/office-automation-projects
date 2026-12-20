@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-914672 | Patient: Sam Patel | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-11
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D6240 | 8 | $1,097.94 | $681.24 | $416.70 | $315.62 | $365.62 | 
+D6240 | 8 | $1,097.94 | $681.24 | $416.70 | $315.62 | $365.62 | 
+TOTAL PAID $631.24 | TOTAL PATIENT $731.24 | TOTAL ADJUSTMENT $833.40
+Payment (EFT) received: $315.62

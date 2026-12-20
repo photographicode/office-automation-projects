@@ -1,0 +1,10 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-979871 | Patient: Riley Rivera | Provider: Harbor Family Dentistry (fictional) | Service date 2026-03-24
+Coverage: preventive 100% / basic 70% / major 50%
+Line 1: procedure D1206. Dentist charged $45.62; plan allows $29.06; adjustment $16.56; we paid $29.06; you owe $0.00. 
+Line 2: procedure D4341 on tooth #32. Dentist charged $261.53; plan allows $165.16; adjustment $96.37; we paid $115.61; you owe $49.55. 
+Line 3: procedure D7140 on tooth #29. Dentist charged $236.62; plan allows $152.51; adjustment $84.11; we paid $106.75; you owe $45.76. 
+Line 4: procedure D2392 on tooth #21. Dentist charged $282.90; plan allows $180.88; adjustment $102.02; we paid $126.61; you owe $54.27. 
+Line 5: procedure D0150. Dentist charged $106.21; plan allows $63.77; adjustment $42.44; we paid $63.77; you owe $0.00. 
+TOTAL PAID $441.80 | TOTAL PATIENT $149.58 | TOTAL ADJUSTMENT $341.50
+Payment (EFT) received: $441.80

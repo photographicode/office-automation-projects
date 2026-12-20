@@ -1,0 +1,8 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-373885 | Patient: Riley Tanaka | Provider: Maple Street Dental (fictional) | Service date 2026-09-02
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2392 | 32 | $303.69 | $254.20 | $49.49 | $163.36 | $90.84 | 
+D1110 | - | $115.04 | $91.66 | $23.38 | $91.66 | $0.00 | 
+TOTAL PAID $295.02 | TOTAL PATIENT $90.84 | TOTAL ADJUSTMENT $72.87
+Payment (EFT) received: $255.02

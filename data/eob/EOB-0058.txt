@@ -1,0 +1,6 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-972243 | Patient: Quinn Okafor | Provider: Maple Street Dental (fictional) | Service date 2026-06-16
+Coverage: preventive 100% / basic 80% / major 50%
+D7140  $250.47  ALLOWED $208.16  ADJ $42.31  PD $166.52  PT $41.64    T23
+TOTAL PAID $166.52 | TOTAL PATIENT $41.64 | TOTAL ADJUSTMENT $42.31
+Payment (EFT) received: $166.52

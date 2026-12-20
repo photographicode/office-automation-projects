@@ -1,0 +1,569 @@
+1
+00:00:00,381 --> 00:00:05,596
+The camera operator trimmed all the
+b-roll the night before the premiere.
+
+2
+00:00:05,778 --> 00:00:08,636
+The editor colour graded a short teaser.
+
+3
+00:00:09,093 --> 00:00:11,951
+Mia rechecked the live stream recording.
+
+4
+00:00:12,403 --> 00:00:13,168
+Yes.
+
+5
+00:00:13,437 --> 00:00:18,223
+The producer marked the opening
+shot the night before the premiere.
+
+6
+00:00:18,712 --> 00:00:23,212
+Our host synced both camera angles
+after the client sent notes.
+
+7
+00:00:23,479 --> 00:00:28,694
+The producer trimmed every clip before
+lunch after the client sent notes.
+
+8
+00:00:29,132 --> 00:00:31,990
+The intern checked the last scene again.
+
+9
+00:00:32,337 --> 00:00:40,116
+The intern uploaded every clip before
+lunch the night before the premiere.
+
+10
+00:00:40,588 --> 00:00:43,946
+The producer rechecked
+every clip before lunch.
+
+11
+00:00:44,255 --> 00:00:48,827
+The editor uploaded every clip
+before lunch before the deadline.
+
+12
+00:00:49,045 --> 00:00:51,474
+Our host trimmed the opening shot.
+
+13
+00:00:51,862 --> 00:00:57,148
+The camera operator cut a short teaser
+while the stream was still running.
+
+15
+00:00:57,527 --> 00:01:01,527
+She exported the title card
+after the client sent notes.
+
+16
+00:01:02,006 --> 00:01:06,864
+Our host uploaded the title card
+while the stream was still running.
+
+17
+00:01:07,122 --> 00:01:09,765
+The producer synced the opening shot.
+
+18
+00:01:10,022 --> 00:01:12,594
+The intern checked the opening shot.
+
+19
+00:01:12,818 --> 00:01:14,818
+Mia synced the opening shot.
+
+20
+00:01:15,280 --> 00:01:22,974
+The director colour graded the title
+card the night before the premiere.
+
+21
+00:01:23,433 --> 00:01:26,505
+The intern trimmed
+every clip before lunch.
+
+22
+00:01:26,710 --> 00:01:29,210
+The director synced a short teaser.
+
+23
+00:01:29,560 --> 00:01:33,775
+The intern marked the last
+scene again before the deadline.
+
+24
+00:01:34,191 --> 00:01:36,549
+Our host exported a short teaser.
+
+25
+00:01:36,944 --> 00:01:40,778
+The camera operator synced both camera angles.
+
+26
+00:01:41,199 --> 00:01:46,557
+The camera operator checked both camera
+angles after the client sent notes.
+
+27
+00:01:46,777 --> 00:01:51,563
+A guest cut the interview audio
+while the stream was still running.
+
+28
+00:01:52,015 --> 00:01:54,658
+The editor marked both camera angles.
+
+29
+00:01:54,967 --> 00:01:58,182
+The editor checked the
+live stream recording.
+
+30
+00:01:58,366 --> 00:02:00,799
+The producer rechecked the interview
+audio the night before the premiere.
+
+31
+00:02:00,986 --> 00:02:05,915
+The editor exported both camera
+angles the night before the premiere.
+
+32
+00:02:06,245 --> 00:02:11,817
+The editor checked every clip before
+lunch while the stream was still running.
+
+33
+00:02:12,013 --> 00:02:16,371
+Our host synced the title card
+the night before the premiere.
+
+34
+00:02:16,690 --> 00:02:21,833
+Mia marked the live stream recording
+while the stream was still running.
+
+35
+00:02:22,260 --> 00:02:26,094
+Mia marked a short teaser before the deadline.
+
+36
+00:02:26,411 --> 00:02:31,911
+The producer colour graded the title
+card while the stream was still running.
+
+37
+00:02:32,163 --> 00:02:35,306
+The intern colour graded
+both camera angles.
+
+38
+00:02:35,563 --> 00:02:38,849
+The camera operator
+marked both camera angles.
+
+39
+00:02:39,019 --> 00:02:43,734
+Our host synced the interview audio
+the night before the premiere.
+
+40
+00:02:43,941 --> 00:02:45,441
+
+
+41
+00:02:45,821 --> 00:02:51,321
+The producer colour graded the title
+card while the stream was still running.
+
+42
+00:02:51,666 --> 00:02:56,595
+The director marked both camera
+angles the night before the premiere.
+
+43
+00:02:57,064 --> 00:03:01,922
+A guest checked the opening shot
+while the stream was still running.
+
+44
+00:03:02,214 --> 00:03:06,857
+The editor synced both camera
+angles after the client sent notes.
+
+45
+00:03:07,165 --> 00:03:10,499
+Roll the tape
+We go live now
+Cut to wide
+
+46
+00:03:10,881 --> 00:03:13,239
+The editor synced a short teaser.
+
+47
+00:03:13,461 --> 00:03:16,319
+Our host marked every clip before lunch.
+
+48
+00:03:16,791 --> 00:03:21,006
+A guest checked a short teaser
+after the client sent notes.
+
+49
+00:03:21,258 --> 00:03:26,544
+The producer exported the opening shot
+while the stream was still running.
+
+50
+00:03:26,935 --> 00:03:29,335
+The camera operator uploaded a short
+teaser after the client sent notes.
+
+51
+00:03:29,529 --> 00:03:33,958
+She trimmed the title card while
+the stream was still running.
+
+52
+00:03:34,389 --> 00:03:39,889
+The director rechecked the live stream
+recording after the client sent notes.
+
+53
+00:03:40,206 --> 00:03:44,921
+She checked every clip before lunch
+the night before the premiere.
+
+54
+00:03:45,180 --> 00:03:48,038
+The intern checked the last scene again.
+
+56
+00:03:48,462 --> 00:03:52,748
+The producer trimmed both camera
+angles before the deadline.
+
+57
+00:03:53,156 --> 00:03:55,799
+The editor marked both camera angles.
+
+58
+00:03:56,230 --> 00:04:01,373
+The producer marked the opening shot
+while the stream was still running.
+
+59
+00:04:01,634 --> 00:04:04,420
+The intern trimmed the interview audio.
+
+60
+00:04:04,842 --> 00:04:09,628
+The camera operator marked the
+interview audio before the deadline.
+
+61
+00:04:10,042 --> 00:04:12,900
+The  intern cut every clip before lunch.
+
+62
+00:04:13,307 --> 00:04:15,736
+The intern trimmed all the b-roll.
+
+63
+00:04:15,908 --> 00:04:20,694
+The intern cut every clip before
+lunch after the client sent notes.
+
+64
+00:04:21,095 --> 00:04:24,167
+The camera operator
+checked all the b-roll.
+
+65
+00:04:24,551 --> 00:04:29,409
+The intern synced a short teaser
+while the stream was still running.
+
+66
+00:04:29,801 --> 00:04:31,301
+
+
+67
+00:04:31,703 --> 00:04:34,775
+A guest uploaded the
+live stream recording.
+
+68
+00:04:35,193 --> 00:04:39,336
+Our host colour graded the
+title card before the deadline.
+
+69
+00:04:39,802 --> 00:04:42,588
+The producer exported the opening shot.
+
+70
+00:04:42,756 --> 00:04:46,399
+The camera operator colour
+graded the opening shot.
+
+71
+00:04:46,694 --> 00:04:46,541
+A guest colour graded the live
+stream recording before the deadline.
+
+72
+00:04:47,099 --> 00:04:51,671
+Our host cut the last scene again
+the night before the premiere.
+
+73
+00:04:51,922 --> 00:04:56,851
+The director uploaded the opening
+shot the night before the premiere.
+
+74
+00:04:57,193 --> 00:05:01,836
+The intern cut the interview audio
+the night before the premiere.
+
+75
+00:05:02,261 --> 00:05:05,261
+The director colour graded all the b-roll.
+
+76
+00:05:05,521 --> 00:05:09,105
+We go live now
+Keep it simple
+One more take
+
+77
+00:05:09,347 --> 00:05:13,419
+A guest colour graded a short
+teaser before the deadline.
+
+78
+00:05:13,668 --> 00:05:17,526
+The camera operator colour
+graded the interview audio.
+
+79
+00:05:17,721 --> 00:05:21,579
+The intern checked the title
+card before the deadline.
+
+80
+00:05:21,944 --> 00:05:27,444
+The camera operator colour graded the
+title card after the client sent notes.
+
+81
+00:05:27,053 --> 00:05:31,625
+The editor checked a short teaser
+the night before the premiere.
+
+82
+00:05:32,124 --> 00:05:35,767
+A guest checked all the
+b-roll before the deadline.
+
+83
+00:05:36,241 --> 00:05:41,313
+The director colour graded every clip
+before lunch before the deadline.
+
+84
+00:05:41,709 --> 00:05:44,138
+The editor trimmed all the b-roll.
+
+85
+00:05:44,602 --> 00:05:48,602
+Mia exported a short teaser
+after the client sent notes.
+
+86
+00:05:48,638 --> 00:05:50,996
+She exported the interview audio.
+
+87
+00:05:51,490 --> 00:05:54,776
+The editor exported the
+live stream recording.
+
+88
+00:05:54,965 --> 00:05:58,037
+A guest uploaded the
+live stream recording.
+
+89
+00:05:58,405 --> 00:06:02,691
+A guest uploaded a short teaser
+after the client sent notes.
+
+90
+00:06:03,148 --> 00:06:07,006
+The editor trimmed a short
+teaser before the deadline.
+
+91
+00:06:06,699 --> 00:06:11,557
+Mia rechecked both camera angles
+while the stream was still running.
+
+92
+00:06:11,806 --> 00:06:16,878
+The camera operator checked all the
+b-roll after the client sent notes.
+
+93
+00:06:17,035 --> 00:06:20,821
+Our host uploaded a short
+teaser before the deadline.
+
+94
+00:06:21,229 --> 00:06:25,801
+A guest synced the last scene
+again after the client sent notes.
+
+95
+00:06:26,010 --> 00:06:31,653
+The camera operator uploaded the interview
+audio the night before the premiere.
+
+96
+00:06:31,971 --> 00:06:31,664
+A guest uploaded the interview
+audio after the client sent notes.
+
+97
+00:06:32,226 --> 00:06:37,726
+The camera operator checked both camera
+angles the night before the premiere.
+
+98
+00:06:38,030 --> 00:06:43,102
+Our host trimmed both camera angles
+while the stream was still running.
+
+99
+00:06:43,579 --> 00:06:48,865
+The editor colour graded the last scene
+again after the client sent notes.
+
+100
+00:06:49,356 --> 00:06:53,428
+A guest colour graded the
+title card before the deadline.
+
+101
+00:06:53,869 --> 00:06:56,512
+The  director checked the title card.
+
+102
+00:06:56,925 --> 00:07:01,354
+She checked the title card while
+the stream was still running.
+
+103
+00:07:01,798 --> 00:07:04,084
+Our host checked a short teaser.
+
+104
+00:07:04,365 --> 00:07:09,151
+The intern cut the opening shot
+while the stream was still running.
+
+105
+00:07:09,401 --> 00:07:14,616
+The intern trimmed every clip before
+lunch the night before the premiere.
+
+106
+00:07:14,685 --> 00:07:18,828
+The producer rechecked all the
+b-roll before the deadline.
+
+107
+00:07:19,238 --> 00:07:23,524
+Our host cut the opening shot
+the night before the premiere.
+
+108
+00:07:23,871 --> 00:07:26,586
+The intern marked the interview audio.
+
+109
+00:07:26,989 --> 00:07:32,275
+The editor uploaded the live stream
+recording after the client sent notes.
+
+110
+00:07:32,640 --> 00:07:37,140
+The director uploaded the last
+scene again before the deadline.
+
+111
+00:07:37,477 --> 00:07:38,123
+OK.
+
+112
+00:07:38,520 --> 00:07:43,378
+The producer cut the last scene
+again the night before the premiere.
+
+113
+00:07:43,867 --> 00:07:48,725
+The producer trimmed the opening
+shot the night before the premiere.
+
+114
+00:07:49,000 --> 00:07:53,500
+The editor exported the title
+card after the client sent notes.
+
+115
+00:07:53,849 --> 00:07:56,278
+A guest uploaded the opening shot.
+
+116
+00:07:56,725 --> 00:08:01,083
+A guest checked a short teaser
+the night before the premiere.
+
+117
+00:08:01,452 --> 00:08:05,452
+Mia synced a short teaser the
+night before the premiere.
+
+118
+00:08:05,625 --> 00:08:10,197
+Our host marked the interview
+audio after the client sent notes.
+
+119
+00:08:10,472 --> 00:08:14,758
+Our host trimmed the title card
+after the client sent notes.
+
+120
+00:08:15,141 --> 00:08:17,356
+She trimmed both camera angles.
+
+121
+00:08:17,776 --> 00:08:20,991
+Our host rechecked the
+live stream recording.
+
+122
+00:08:21,212 --> 00:08:26,141
+The intern marked the last scene
+again the night before the premiere.

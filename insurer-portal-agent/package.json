@@ -1,0 +1,15 @@
+{
+  "name": "insurer-portal-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser agent that logs in to a fictional insurer portal and reads patient benefits. Fictional portal, synthetic data, practice project.",
+  "scripts": {
+    "test": "node --test test/",
+    "agent": "node agent.mjs",
+    "portal": "node portal/server.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

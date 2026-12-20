@@ -1,0 +1,11 @@
+Summit Smile Benefits - EXPLANATION OF BENEFITS
+Claim C-396320 | Patient: Morgan Silva | Provider: Harbor Family Dentistry (fictional) | Service date 2026-02-28
+Coverage: preventive 100% / basic 70% / major 50%
+D2391  $207.87  ALLOWED $180.28  ADJ $27.59  PD $126.19  PT $54.09    T5
+D2392  $271.99  ALLOWED $178.86  ADJ $93.13  PD $125.20  PT $53.66    T3
+D6240  $1,064.24  ALLOWED $862.45  ADJ $201.79  PD $431.22  PT $431.23    T31
+D0150  $92.77  ALLOWED $76.23  ADJ $16.54  PD $76.23  PT $0.00    T0
+D1206  $40.55  ALLOWED $29.14  ADJ $11.41  PD $0.00  PT $29.14  CARC B5 frequency limit exceeded  T0
+D2391  $207.87  ALLOWED $180.28  ADJ $27.59  PD $126.19  PT $54.09    T5
+TOTAL PAID $885.03 | TOTAL PATIENT $622.21 | TOTAL ADJUSTMENT $378.05
+Payment (EFT) received: $758.84

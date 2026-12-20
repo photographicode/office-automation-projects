@@ -1,0 +1,6 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-781503 | Patient: Jamie Haddad | Provider: Harbor Family Dentistry (fictional) | Service date 2026-08-09
+Coverage: preventive 100% / basic 70% / major 50%
+D1206  $39.87  ALLOWED $32.36  ADJ $7.51  PD $32.36  PT $0.00    T0
+TOTAL PAID $32.36 | TOTAL PATIENT $0.00 | TOTAL ADJUSTMENT $7.51
+Payment (EFT) received: $32.36

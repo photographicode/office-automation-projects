@@ -1,0 +1,8 @@
+Northwind Dental - EXPLANATION OF BENEFITS
+Claim C-818658 | Patient: Jamie Nguyen | Provider: Harbor Family Dentistry (fictional) | Service date 2026-01-08
+Coverage: preventive 100% / basic 80% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D2391 | 9 | $215.56 | $135.61 | $79.95 | $108.48 | $27.13 | 
+D1110 | - | $124.56 | $94.68 | $29.88 | $94.68 | $0.00 | 
+TOTAL PAID $203.16 | TOTAL PATIENT $27.13 | TOTAL ADJUSTMENT $109.83
+Payment (EFT) received: $203.16

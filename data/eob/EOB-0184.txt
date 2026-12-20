@@ -1,0 +1,8 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-647572 | Patient: Alex Okafor | Provider: Harbor Family Dentistry (fictional) | Service date 2026-04-18
+Coverage: preventive 100% / basic 80% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D1206 | - | $45.68 | $29.31 | $16.37 | $0.00 | $29.31 | 
+D1206 | - | $45.68 | $29.31 | $16.37 | $0.00 | $29.31 | 
+TOTAL PAID $0.00 | TOTAL PATIENT $58.62 | TOTAL ADJUSTMENT $32.74
+Payment (EFT) received: $0.00

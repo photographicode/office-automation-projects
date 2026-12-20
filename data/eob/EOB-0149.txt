@@ -1,0 +1,10 @@
+Bluebird Dental Plan - EXPLANATION OF BENEFITS
+Claim C-351537 | Patient: Avery Tanaka | Provider: Maple Street Dental (fictional) | Service date 2026-11-28
+Coverage: preventive 100% / basic 70% / major 60%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D1206 | - | $39.19 | $24.54 | $14.65 | $24.54 | $0.00 | 
+D0150 | - | $93.15 | $62.94 | $30.21 | $62.94 | $0.00 | 
+D2391 | 17 | $219.14 | $141.54 | $77.60 | $99.07 | $42.47 | 
+D2391 | 9 | $239.37 | $162.62 | $76.75 | $113.83 | $48.79 | 
+TOTAL PAID $300.38 | TOTAL PATIENT $91.26 | TOTAL ADJUSTMENT $199.21
+Payment (EFT) received: $300.38

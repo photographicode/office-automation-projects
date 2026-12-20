@@ -1,0 +1,9 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-788423 | Patient: Sam Moreau | Provider: Harbor Family Dentistry (fictional) | Service date 2026-06-01
+Coverage: preventive 100% / basic 70% / major 60%
+Line 1: procedure D0150. Dentist charged $94.05; plan allows $63.80; adjustment $30.25; we paid $13.80; you owe $50.00. 
+Line 2: procedure D2740 on tooth #18. Dentist charged $1,269.77; plan allows $793.30; adjustment $476.47; we paid $475.98; you owe $317.32. 
+Line 3: procedure D1110. Dentist charged $127.89; plan allows $87.47; adjustment $40.42; we paid $87.47; you owe $0.00. 
+Line 4: procedure D0150. Dentist charged $108.62; plan allows $75.64; adjustment $32.98; we paid $75.64; you owe $0.00. 
+TOTAL PAID $652.89 | TOTAL PATIENT $367.32 | TOTAL ADJUSTMENT $580.12
+Payment (EFT) received: $652.89

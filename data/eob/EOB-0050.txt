@@ -1,0 +1,7 @@
+Cedar Mutual Dental - EXPLANATION OF BENEFITS
+Claim C-648498 | Patient: Riley Haddad | Provider: Lakeside Smiles (fictional) | Service date 2026-04-20
+Coverage: preventive 100% / basic 70% / major 50%
+CDT | Tooth | Billed | Allowed | Write-off | Ins paid | Patient owes | Remark
+D0120 | - | $52.84 | $40.09 | $12.75 | $0.00 | $40.09 | 
+TOTAL PAID $0.00 | TOTAL PATIENT $40.09 | TOTAL ADJUSTMENT $12.75
+Payment (EFT) received: $0.00
